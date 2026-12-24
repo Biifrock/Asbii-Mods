@@ -39,7 +39,7 @@ Needs **Royalty**. Every other DLC is optional.
 
 | Family | Status | Reviewed |
 |---|---|---|
-| **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 96 with no conflicts |
+| **All Vanilla Expanded mods** | 🟢 Expected to work | 97 mods, 97 with no conflicts |
 | **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work, with exceptions below | 31 mods, 29 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work, with exceptions below | 14 mods, 13 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
@@ -50,7 +50,7 @@ Needs **Royalty**. Every other DLC is optional.
 
 ## Check these
 
-These 11 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 10 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
@@ -64,7 +64,6 @@ These 11 mods change some of the same parts of the game as this one. That is com
 | [Mimic Slime - Deliria](https://steamcommunity.com/sharedfiles/filedetails/?id=3636189401) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Silversol's Mechanoid Overlord](https://steamcommunity.com/sharedfiles/filedetails/?id=3844811843) | 🟡 Partial | Both change what happens when a pawn dies. |
-| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178) | 🟡 Partial | Both change what happens when a pawn dies. |
 
