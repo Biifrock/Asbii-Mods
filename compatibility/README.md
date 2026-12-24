@@ -5,16 +5,27 @@ Pick a mod to see what it works with. Combat Extended always comes first.
 ## Psycasts
 
 - [Asbii Aeromancy](Aeromancy.md)
+- [Asbii Algomancy](Algomancy.md)
 - [Asbii Animancy](Animancy.md)
+- [Asbii Chronomancy](Chronomancy.md)
+- [Asbii Crystallomancy](Crystallomancy.md)
 - [Asbii Electromancy](Electromancy.md)
 - [Asbii Geomancy](Geomancy.md)
 - [Asbii Gravimancy](Gravimancy.md)
 - [Asbii Heliomancy](Heliomancy.md)
 - [Asbii Hemomancy](Hemomancy.md)
 - [Asbii Hydromancy](Hydromancy.md)
+- [Asbii Mutamancy](Mutamancy.md)
+- [Asbii Necromancy](Necromancy.md)
 - [Asbii Neuromancy](Neuromancy.md)
 - [Asbii Nyctomancy](Nyctomancy.md)
 - [Asbii Pyromancy](Pyromancy.md)
+- [Asbii Runomancy](Runomancy.md)
+- [Asbii Sonomancy](Sonomancy.md)
+- [Asbii Theromancy](Theromancy.md)
+- [Asbii Toximancy](Toximancy.md)
+- [Asbii Tychomancy](Tychomancy.md)
+- [Asbii Voidmancy](Voidmancy.md)
 - [Asbii Voltamancy](Voltamancy.md)
 
 ## UI & Management
