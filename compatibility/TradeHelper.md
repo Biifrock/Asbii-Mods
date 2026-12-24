@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -20,8 +20,8 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | ✅ Tested | Started and tested together in the game. |
-| [RimMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660) | 🟢 Expected to work | No conflicts found in the files. |
-| [(DHM)BLACK MARKET - TradeNetwork](https://steamcommunity.com/sharedfiles/filedetails/?id=3727592467) | 🟡 Partial | Both change trade deals. |
+| [RimMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660) | ✅ Tested | Started and tested together in the game. |
+| [(DHM)BLACK MARKET - TradeNetwork](https://steamcommunity.com/sharedfiles/filedetails/?id=3727592467) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

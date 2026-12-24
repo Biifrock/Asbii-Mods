@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327) | 🟡 Partial | Both change the labels drawn over pawns. |
+| [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327) | ✅ Tested | Started and tested together in the game. |
 | [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
@@ -36,7 +36,7 @@ Works with or without the DLCs.
 | **Dubs mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **Alpha series** | 🟢 Expected to work | 8 mods, 8 with no conflicts |
-| **Andromeda's Nice tabs** | 🟢 Expected to work, with exceptions below | 7 mods, 6 with no conflicts |
+| **Andromeda's Nice tabs** | 🟢 Expected to work | 7 mods, 7 with no conflicts |
 | **Outland and Outer Rim** | 🟢 Expected to work | 4 mods, 4 with no conflicts |
 
 ## Check these

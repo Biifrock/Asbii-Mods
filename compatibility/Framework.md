@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.12.1 · Last reviewed 24 December 2026 · [Steam W
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -19,9 +19,9 @@ RimWorld 1.7 · Mod version 1.12.1 · Last reviewed 24 December 2026 · [Steam W
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | 🟡 Partial | Both change what happens when a pawn dies, how construction finishes, the building preview and other features. |
-| [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762) | 🟢 Expected to work | No conflicts found in the files. |
-| [XML Extensions](https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | ✅ Tested | Started and tested together in the game. |
+| [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762) | ✅ Tested | Started and tested together in the game. |
+| [XML Extensions](https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 
@@ -31,24 +31,23 @@ Works with or without the DLCs.
 
 | Family | Status | Reviewed |
 |---|---|---|
-| **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 92 with no conflicts |
+| **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 93 with no conflicts |
 | **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work, with exceptions below | 31 mods, 29 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work, with exceptions below | 14 mods, 9 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 8 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **Alpha series** | 🟢 Expected to work | 8 mods, 8 with no conflicts |
-| **Andromeda's Nice tabs** | 🟢 Expected to work, with exceptions below | 7 mods, 6 with no conflicts |
+| **Andromeda's Nice tabs** | 🟢 Expected to work | 7 mods, 7 with no conflicts |
 | **Outland and Outer Rim** | 🟢 Expected to work | 4 mods, 4 with no conflicts |
 
 ## Check these
 
-These 48 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 45 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359) | 🟡 Partial | Both change how mods are loaded. |
 | [Adaptive Vehicle Gate 自适应载具门](https://steamcommunity.com/sharedfiles/filedetails/?id=3851653350) | 🟡 Partial | Both change the building preview. |
 | [Ancient urban ruins](https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206) | 🟡 Partial | Both change tending wounds. |
 | [(Aya)Outerm Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3675887482) | 🟡 Partial | Both change what happens when a pawn dies. |
@@ -71,7 +70,6 @@ These 48 mods change some of the same parts of the game as this one. That is com
 | [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | 🟡 Partial | Both change how mods are loaded. |
 | [Lord of the Mysteries](https://steamcommunity.com/sharedfiles/filedetails/?id=3809971059) | 🟡 Partial | Both change what happens when a pawn dies, how abilities are used, how pawns take damage and other features. |
 | [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664) | 🟡 Partial | Both change the psycasts gained with a psylink. |
-| [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) | 🟡 Partial | Both change refueling. |
 | [Mimic Slime - Deliria](https://steamcommunity.com/sharedfiles/filedetails/?id=3636189401) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219) | 🟡 Partial | Both change equipping weapons and how pawns take damage. |
@@ -89,7 +87,6 @@ These 48 mods change some of the same parts of the game as this one. That is com
 | [The Dead Man's Switch](https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478) | 🟡 Partial | Both change births. |
 | [The Dead Man's Switch - Control Spine](https://steamcommunity.com/sharedfiles/filedetails/?id=3431511558) | 🟡 Partial | Both change how pawns take damage. |
 | [The Dead Man's Switch - Taktikmagier](https://steamcommunity.com/sharedfiles/filedetails/?id=3826500999) | 🟡 Partial | Both change the psycasts gained with a psylink. |
-| [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327) | 🟡 Partial | Both change the labels drawn over pawns. |
 | [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | 🟡 Partial | Both change resurrection. |
 | [Vanilla Gravship Expanded - Chapter 1](https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606) | 🟡 Partial | Both change the labels drawn over pawns. |
 | [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801) | 🟡 Partial | Both change how heads are chosen. |
@@ -101,12 +98,13 @@ These 48 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 213 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 215 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
 - [(1.7) Colonist Portrait UI](https://steamcommunity.com/sharedfiles/filedetails/?id=3830092792)
 - [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602)
+- [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359)
 - [Advanced Bridges & Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3590124341)
 - [Allow Tool - 1.7 Fix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844258762)
 - [Ancient amorphous threat](https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985)
@@ -206,6 +204,7 @@ These 48 mods change some of the same parts of the game as this one. That is com
 - [Mech Charger Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3332603923)
 - [Mechlink Reinforcement](https://steamcommunity.com/sharedfiles/filedetails/?id=3824378660)
 - [Mech Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=3809524119)
+- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926)
 - [Medieval Overhaul: Adaptive Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3425601715)
 - [Medieval Signs](https://steamcommunity.com/sharedfiles/filedetails/?id=3488857567)
 - [MedPod](https://steamcommunity.com/sharedfiles/filedetails/?id=2153065191)

@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231) | ✅ Tested | Started and tested together in the game. |
 | [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948) | ✅ Tested | Started and tested together in the game. |
 | [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | 🟢 Expected to work | No conflicts found in the files. |
 

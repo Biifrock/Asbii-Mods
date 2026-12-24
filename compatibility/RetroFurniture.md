@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -29,7 +29,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Vanilla Furniture Expanded - Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Furniture Expanded - Power](https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007) | 🟢 Expected to work | No conflicts found in the files. |
-| [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) | 🟡 Partial | It changes the fuel of some items in this pack. |
+| [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) | ✅ Tested | Started and tested together in the game. |
 | [ReBuild: Doors and Corners](https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980) | 🟢 Expected to work | No conflicts found in the files. |
 | [Magical Decor Compilation](https://steamcommunity.com/sharedfiles/filedetails/?id=3726648335) | 🟢 Expected to work | No conflicts found in the files. |
 | [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) | 🟢 Expected to work | No conflicts found in the files. |

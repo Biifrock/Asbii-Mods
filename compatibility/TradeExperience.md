@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063) | 🟢 Expected to work | No conflicts found in the files. |
+| [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063) | ✅ Tested | Started and tested together in the game. |
 | [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC

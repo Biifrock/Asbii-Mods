@@ -8,7 +8,7 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|
 | ✅ Tested | Both mods were started and tested together in the game. |
 | 🟢 Expected to work | The files of both mods were compared and nothing conflicts. Not tested in the game yet. |
-| 🟡 Partial | Both mods change the same thing and it has not been confirmed in the game. Read the note. |
+| 🟡 Partial | Both mods change the same thing, and either one feature does not work with both or it has not been confirmed in the game. Read the note. |
 | 🔴 Incompatible | Do not use them together. |
 
 ## Combat Extended
@@ -19,9 +19,9 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [OgreStack](https://steamcommunity.com/sharedfiles/filedetails/?id=1447140290) | 🟢 Expected to work | No conflicts found in the files. |
-| [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359) | 🟡 Partial | Both change storage. |
-| [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) | 🟢 Expected to work | No conflicts found in the files. |
+| [OgreStack](https://steamcommunity.com/sharedfiles/filedetails/?id=1447140290) | ✅ Tested | Started and tested together in the game. |
+| [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359) | ✅ Tested | Started and tested together in the game. |
+| [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 
