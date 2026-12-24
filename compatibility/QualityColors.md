@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.2.1 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Quality Colors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3513846773) | 🟡 Partial | Both change the Gear tab. |
-| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | 🟢 Expected to work | No conflicts found in the files. |
+| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

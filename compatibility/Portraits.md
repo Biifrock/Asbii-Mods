@@ -21,7 +21,7 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|---|
 | [(1.7) Colonist Portrait UI](https://steamcommunity.com/sharedfiles/filedetails/?id=3830092792) | 🟢 Expected to work | No conflicts found in the files. |
 | [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356) | 🟢 Expected to work | No conflicts found in the files. |
-| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | 🟢 Expected to work | No conflicts found in the files. |
+| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

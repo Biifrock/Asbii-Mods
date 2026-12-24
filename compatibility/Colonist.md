@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.1 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | 🟡 Partial | Both change the inspect panel. |
+| [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | ✅ Tested | Started and tested together in the game. |
 | [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848) | 🟢 Expected to work | No conflicts found in the files. |
 | [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | 🟢 Expected to work | No conflicts found in the files. |
 | [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) | 🟢 Expected to work | No conflicts found in the files. |
