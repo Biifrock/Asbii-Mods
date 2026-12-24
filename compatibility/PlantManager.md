@@ -24,6 +24,13 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558) | 🟢 Expected to work | No conflicts found in the files. |
 | [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Vanilla Skills Expanded**: its passions appear in the growers list.
+- Supports modded plants.
+
 ## DLC
 
 Works with or without the DLCs.

@@ -23,6 +23,13 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | 🟢 Expected to work | No conflicts found in the files. |
 | [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Vanilla Skills Expanded**: its passions count when picking roles.
+- Works with Asbii Assign Manager, Asbii Colonist and Asbii Schedule Manager.
+
 ## DLC
 
 Works with or without the DLCs.

@@ -23,6 +23,14 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948) | 🟢 Expected to work | No conflicts found in the files. |
 | [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Vanilla Ranching Expanded**: hover over an animal to see its breed and genes. Milk, wool and eggs use each animal's genes.
+- Supports modded animals.
+- **Asbii Animal Manager**: your herd plans also appear there.
+
 ## DLC
 
 Works with or without the DLCs.
