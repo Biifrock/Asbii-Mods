@@ -31,6 +31,12 @@ RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | 🟢 Expected to work | No conflicts found in the files. |
 | [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Asbii Pyromancy**: embers spread between enemies connected by psychic threads.
+
 ## DLC
 
 Needs **Royalty**. Every other DLC is optional.

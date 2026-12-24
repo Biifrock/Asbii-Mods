@@ -24,6 +24,15 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302) | 🟢 Expected to work | No conflicts found in the files. |
 | [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Compact Hediffs, Elite Bionics Framework, EPOE and More Injuries**: works with each of them.
+- **Smart Medicine**: shows the medicine for each injury or illness, with a Stock up option next to medical care.
+- **Other mods that change the vanilla Health tab**: they keep working in the vanilla view.
+- **Asbii Inspector**: Health Manager handles the Health tab when both are active.
+
 ## DLC
 
 Works with or without the DLCs.
