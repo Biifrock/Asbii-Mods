@@ -23,6 +23,13 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | 🟡 Partial | Both change who finishes a construction. |
 | [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟡 Partial | Both change how construction finishes and how blueprints are placed. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Ideology**: supports production specialists.
+- Works with Asbii Alert Manager and Asbii Planner.
+
 ## DLC
 
 Works with or without the DLCs.

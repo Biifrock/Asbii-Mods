@@ -23,6 +23,19 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | 🟢 Expected to work | No conflicts found in the files. |
 | [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Pick Up And Haul**: items carried for hauling appear on the Gear page.
+- **Simple Sidearms**: sidearms appear on the Gear page.
+- **Vanilla Psycasts Expanded**: adds a psycaster section to the Bio page.
+- **Vanilla Skills Expanded**: passions and expertise appear on the Bio page.
+- Works with Ideology, Biotech and Anomaly.
+- Supports mods that add skills, needs, stats, surgeries and interactions. The classic view shows everything other mods add to the tabs.
+- **Asbii Battle Report**: you can open the report from the Log tab.
+- **Asbii Health Manager**: it takes over the Health tab when both mods are active.
+
 ## DLC
 
 Works with or without the DLCs.

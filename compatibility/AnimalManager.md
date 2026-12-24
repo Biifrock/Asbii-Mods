@@ -23,6 +23,16 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | 🟢 Expected to work | No conflicts found in the files. |
 | [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Animal Traits System and similar trait mods**: their animal traits appear in the table.
+- **Vanilla Ranching Expanded**: the Genes column shows breed, genes and the herd's alpha.
+- Supports modded animals and their products.
+- If another mod replaces the Animals tab, you can choose which tab to use.
+- **Asbii Ranch Manager**: its herd plans appear in the Animals tab.
+
 ## DLC
 
 Works with or without the DLCs.

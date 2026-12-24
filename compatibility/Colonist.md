@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.1 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**✅ Tested**
+**✅ Tested** · The card shows armour in mm and MPa.
 
 ## Mods that change the same screens
 
@@ -23,6 +23,22 @@ RimWorld 1.7 · Mod version 1.4.1 · Last reviewed 24 December 2026 · [Steam Wo
 | [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848) | 🟢 Expected to work | No conflicts found in the files. |
 | [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | 🟢 Expected to work | No conflicts found in the files. |
 | [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) | 🟢 Expected to work | No conflicts found in the files. |
+
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Character Editor**: a button on the card opens the selected pawn in the editor.
+- **Humanoid Alien Races**: the pawn's race appears next to their xenotype.
+- **Pick Up And Haul**: the card shows items the pawn is carrying to haul.
+- **RimHUD**: the settings show a warning when RimHUD's pane hides the card.
+- **Simple Sidearms**: sidearms appear under gear.
+- **Smart Medicine**: you can stock up on medicine from the Care menu.
+- **Vanilla Psycasts Expanded**: the card shows psycaster level, points and paths.
+- **Vanilla Skills Expanded**: the card shows passions and expertise.
+- Works with Royalty, Ideology, Biotech and Anomaly, including Anomaly entity containment and study.
+- Other mods can add lines to the card with a simple XML def. See API.md for the guide. The Details section keeps the vanilla inspect text, including anything other mods add to it.
+- Asbii Battle Report, Asbii Colony Defensive Tools, Asbii Relationships and Asbii Work Manager: the card shows their information and lets you open each mod directly.
 
 ## DLC
 

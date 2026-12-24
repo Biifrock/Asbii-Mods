@@ -31,6 +31,14 @@ RimWorld 1.7 · Mod version 1.5.1 · Last reviewed 24 December 2026 · [Steam Wo
 | [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟡 Partial | Both change how buildings are placed. |
 | [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | 🟢 Expected to work | No conflicts found in the files. |
 
+## Built-in support
+
+These extras switch on by themselves when the other mod is active. None of those mods is required.
+
+- **Architect Icons**: uses its category icons.
+- Architect Menu Optimizer, Better Architect Menu and Dubs Mint Menus: the settings show a warning when one of these mods also changes the menu.
+- Includes buildings, orders and zones from other mods. You can filter by mod, DLC or tech level.
+
 ## DLC
 
 Works with or without the DLCs.
