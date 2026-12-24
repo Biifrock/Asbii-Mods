@@ -50,7 +50,9 @@ Works with or without the DLCs.
 
 ## Check these
 
-These change the same part of the game as this mod. If you use them together and something looks wrong, please report it.
+These 10 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+
+<details><summary>Show the list</summary>
 
 | Mod | Status | Notes |
 |---|---|---|
@@ -64,6 +66,8 @@ These change the same part of the game as this mod. If you use them together and
 | [Vanilla Factions Expanded - Tribals](https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283) | 🟡 Partial | Both edit some of the same vanilla items. |
 | [Vanilla Gravship Expanded - Chapter 1](https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606) | 🟡 Partial | Both edit some of the same vanilla items. |
 | [Walls are solid](https://steamcommunity.com/sharedfiles/filedetails/?id=2896548513) | 🟡 Partial | Both edit some of the same vanilla items. |
+
+</details>
 
 ## Other reviewed mods
 
