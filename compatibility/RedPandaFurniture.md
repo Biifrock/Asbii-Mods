@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143) | ✅ Tested | Started and tested together in the game. |
 | [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Furniture Expanded - Art](https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) | 🟢 Expected to work | No conflicts found in the files. |
