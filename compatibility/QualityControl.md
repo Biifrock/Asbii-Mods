@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · You can use builder rules and quality targets alongside Combat Extended.
+**✅ Tested** · You can use builder rules and quality targets alongside Combat Extended.
 
 ## Mods with similar features
 

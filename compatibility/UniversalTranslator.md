@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · You can translate missing text from Combat Extended as well.
+**✅ Tested** · You can translate missing text from Combat Extended as well.
 
 ## Mods with similar features
 

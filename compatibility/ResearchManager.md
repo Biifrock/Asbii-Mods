@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · Combat Extended projects are marked and have their own filter.
+**✅ Tested** · Combat Extended projects are marked and have their own filter.
 
 ## Mods that change the same screens
 

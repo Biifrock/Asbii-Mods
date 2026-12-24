@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · Gear shows weight, bulk, ammunition and loadout information.
+**✅ Tested** · Gear shows weight, bulk, ammunition and loadout information.
 
 ## Mods that change the same screens
 

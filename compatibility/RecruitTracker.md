@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · Recruitment estimates use prisoner and warden data without changing combat.
+**✅ Tested** · Recruitment estimates use prisoner and warden data without changing combat.
 
 ## Mods with similar features
 

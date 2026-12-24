@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · With Combat Extended, the Armor view shows protection by body zone in mm and MPa and flags gaps in coverage.
+**✅ Tested** · With Combat Extended, the Armor view shows protection by body zone in mm and MPa and flags gaps in coverage.
 
 ## Mods that change the same screens
 

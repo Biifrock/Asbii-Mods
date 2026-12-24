@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · With Combat Extended active, the weapon display shows how many rounds are left in the magazine.
+**✅ Tested** · With Combat Extended active, the weapon display shows how many rounds are left in the magazine.
 
 ## Mods that change the same screens
 
