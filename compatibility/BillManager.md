@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**🟢 Expected to work** · Weapon comparisons include damage by ammo type, penetration in mm and MPa, magazine size, reload time and DPS with and without reloading.
+**✅ Tested** · Weapon comparisons include damage by ammo type, penetration in mm and MPa, magazine size, reload time and DPS with and without reloading.
 
 ## Mods that change the same screens
 

@@ -13,7 +13,7 @@ RimWorld 1.7 · Mod version 1.3.1 · Last reviewed 24 December 2026 · [Steam Wo
 
 ## Combat Extended
 
-**✅ Tested**
+**🟢 Expected to work**
 
 ## Mods with similar features
 
