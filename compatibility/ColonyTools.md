@@ -19,9 +19,9 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558) | 🟢 Expected to work | No conflicts found in the files. |
-| [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | 🟢 Expected to work | No conflicts found in the files. |
-| [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558) | ✅ Tested | Started and tested together in the game. |
+| [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | ✅ Tested | Started and tested together in the game. |
+| [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602) | ✅ Tested | Started and tested together in the game. |
 
 ## Built-in support
 

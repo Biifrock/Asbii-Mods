@@ -20,8 +20,8 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | ✅ Tested | Started and tested together in the game. |
-| [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | 🟢 Expected to work | No conflicts found in the files. |
-| [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) | 🟢 Expected to work | No conflicts found in the files. |
+| [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | ✅ Tested | Started and tested together in the game. |
+| [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) | ✅ Tested | Started and tested together in the game. |
 
 ## Built-in support
 

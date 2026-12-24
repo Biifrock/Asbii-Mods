@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901) | ✅ Tested | Started and tested together in the game. |
 | [RimMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660) | 🟢 Expected to work | No conflicts found in the files. |
 | [(DHM)BLACK MARKET - TradeNetwork](https://steamcommunity.com/sharedfiles/filedetails/?id=3727592467) | 🟡 Partial | Both change trade deals. |
 

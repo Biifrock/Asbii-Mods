@@ -6,6 +6,7 @@ Pick a mod to see what it works with. Combat Extended always comes first.
 
 - [Asbii Aeromancy](Aeromancy.md)
 - [Asbii Animancy](Animancy.md)
+- [Asbii Electromancy](Electromancy.md)
 - [Asbii Geomancy](Geomancy.md)
 - [Asbii Gravimancy](Gravimancy.md)
 - [Asbii Heliomancy](Heliomancy.md)
@@ -14,6 +15,7 @@ Pick a mod to see what it works with. Combat Extended always comes first.
 - [Asbii Neuromancy](Neuromancy.md)
 - [Asbii Nyctomancy](Nyctomancy.md)
 - [Asbii Pyromancy](Pyromancy.md)
+- [Asbii Voltamancy](Voltamancy.md)
 
 ## UI & Management
 

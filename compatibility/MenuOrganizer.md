@@ -19,8 +19,8 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324) | 🟢 Expected to work | No conflicts found in the files. |
-| [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324) | ✅ Tested | Started and tested together in the game. |
+| [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

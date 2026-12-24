@@ -19,8 +19,8 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | 🟢 Expected to work | No conflicts found in the files. |
-| [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657) | 🟢 Expected to work | No conflicts found in the files. |
+| [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | ✅ Tested | Started and tested together in the game. |
+| [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657) | ✅ Tested | Started and tested together in the game. |
 
 ## Built-in support
 

@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602) | 🟢 Expected to work | No conflicts found in the files. |
+| [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602) | ✅ Tested | Started and tested together in the game. |
 | [Camera+](https://steamcommunity.com/sharedfiles/filedetails/?id=867467808) | 🟢 Expected to work | No conflicts found in the files. |
 | [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) | 🟢 Expected to work | No conflicts found in the files. |
 

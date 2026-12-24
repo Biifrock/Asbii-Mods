@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327) | 🟡 Partial | Both change the labels drawn over pawns. |
-| [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356) | 🟡 Partial | Both change the colonist bar. |
+| [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

@@ -20,8 +20,8 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [MinifyEverything](https://steamcommunity.com/sharedfiles/filedetails/?id=872762753) | 🟢 Expected to work | No conflicts found in the files. |
-| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟡 Partial | Both change how buildings are placed. |
-| [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | 🟢 Expected to work | No conflicts found in the files. |
+| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | ✅ Tested | Started and tested together in the game. |
+| [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

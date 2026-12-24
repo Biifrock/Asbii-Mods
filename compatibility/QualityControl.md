@@ -20,8 +20,8 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [QualityBuilder Unofficial 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087) | 🟡 Partial | Both change who finishes a construction. |
-| [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | 🟡 Partial | Both change who finishes a construction. |
-| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟡 Partial | Both change how construction finishes and how blueprints are placed. |
+| [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773) | ✅ Tested | Started and tested together in the game. |
+| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | ✅ Tested | Started and tested together in the game. |
 
 ## Built-in support
 

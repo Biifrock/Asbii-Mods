@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.3.1 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829) | 🟢 Expected to work | No conflicts found in the files. |
-| [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477) | 🟢 Expected to work | No conflicts found in the files. |
+| [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

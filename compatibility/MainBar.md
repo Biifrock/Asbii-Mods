@@ -20,8 +20,8 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) | ✅ Tested | Started and tested together in the game. |
-| [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324) | 🟡 Partial | Both change the bottom menu bar. |
-| [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | 🟡 Partial | Both change the bottom menu bar. |
+| [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324) | ✅ Tested | Started and tested together in the game. |
+| [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 
@@ -31,10 +31,10 @@ Works with or without the DLCs.
 
 | Family | Status | Reviewed |
 |---|---|---|
-| **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 96 with no conflicts |
+| **All Vanilla Expanded mods** | 🟢 Expected to work | 97 mods, 97 with no conflicts |
 | **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work | 31 mods, 31 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work | 14 mods, 14 with no conflicts |
-| **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 9 with no conflicts |
+| **Dubs mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **Alpha series** | 🟢 Expected to work | 8 mods, 8 with no conflicts |
 | **Andromeda's Nice tabs** | 🟢 Expected to work | 7 mods, 7 with no conflicts |

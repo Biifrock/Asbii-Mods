@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Damage Indicators (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016331497) | 🟢 Expected to work | No conflicts found in the files. |
+| [Damage Indicators (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016331497) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

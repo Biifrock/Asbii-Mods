@@ -42,7 +42,7 @@ Works with or without the DLCs.
 
 ## Check these
 
-These 49 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 48 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
@@ -78,7 +78,6 @@ These 49 mods change some of the same parts of the game as this one. That is com
 | [Passer Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3805568727) | 🟡 Partial | Both change how pawns take damage. |
 | [PsiTech](https://steamcommunity.com/sharedfiles/filedetails/?id=2078892294) | 🟡 Partial | Both change how pawns take damage. |
 | [Raven Race - Embers in Shadow](https://steamcommunity.com/sharedfiles/filedetails/?id=3781005562) | 🟡 Partial | Both change tending wounds, births, the game over check and other features. |
-| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟡 Partial | Both change how construction finishes and the building preview. |
 | [Rim of Evil: Northern Frontier](https://steamcommunity.com/sharedfiles/filedetails/?id=3657594516) | 🟡 Partial | Both change how pawns take damage. |
 | [Rimesis](https://steamcommunity.com/sharedfiles/filedetails/?id=3767949538) | 🟡 Partial | Both change how pawns take damage. |
 | [SakuraSaintess SuccubusLove](https://steamcommunity.com/sharedfiles/filedetails/?id=3811101824) | 🟡 Partial | Both change how abilities are used and births. |
@@ -102,7 +101,7 @@ These 49 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 212 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 213 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -260,6 +259,7 @@ These 49 mods change some of the same parts of the game as this one. That is com
 - [ReBuild: Doors and Corners](https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980)
 - [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097)
 - [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
+- [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009)
 - [Replimat](https://steamcommunity.com/sharedfiles/filedetails/?id=1715402900)
 - [RimCities](https://steamcommunity.com/sharedfiles/filedetails/?id=1775170117)
 - [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829)

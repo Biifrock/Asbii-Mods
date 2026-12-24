@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.4.1 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159) | 🟢 Expected to work | No conflicts found in the files. |
-| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | 🟡 Partial | Both change the build and order tools. |
+| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

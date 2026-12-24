@@ -19,10 +19,10 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477) | 🟢 Expected to work | No conflicts found in the files. |
-| [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535) | 🟢 Expected to work | No conflicts found in the files. |
+| [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477) | ✅ Tested | Started and tested together in the game. |
+| [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535) | ✅ Tested | Started and tested together in the game. |
 | [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | 🟢 Expected to work | No conflicts found in the files. |
-| [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

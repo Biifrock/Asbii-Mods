@@ -19,8 +19,8 @@ RimWorld 1.7 · Mod version 1.6.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | 🟡 Partial | Both change how mods are loaded. |
-| [Missile Girl - Performance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623) | 🟢 Expected to work | No conflicts found in the files. |
+| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | 🟡 Partial | With Loading Progress on, the time of the last loading step is not split by mod. Everything else passed its tests in the game. |
+| [Missile Girl - Performance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623) | ✅ Tested | Started and tested together in the game. |
 | [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050) | 🟢 Expected to work | No conflicts found in the files. |
 
 ## DLC

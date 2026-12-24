@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972) | 🟢 Expected to work | No conflicts found in the files. |
+| [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972) | ✅ Tested | Started and tested together in the game. |
 | [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182) | 🟢 Expected to work | No conflicts found in the files. |
 
 ## DLC

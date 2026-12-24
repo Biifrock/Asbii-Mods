@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | 🟡 Partial | Both change the Health tab. |
+| [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | ✅ Tested | Started and tested together in the game. |
 | [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) | 🟡 Partial | Both change how medicine is chosen. |
 | [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302) | 🟢 Expected to work | No conflicts found in the files. |
 | [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192) | 🟢 Expected to work | No conflicts found in the files. |
@@ -47,7 +47,7 @@ Works with or without the DLCs.
 | **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 9 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **Alpha series** | 🟢 Expected to work | 8 mods, 8 with no conflicts |
-| **Andromeda's Nice tabs** | 🟢 Expected to work, with exceptions below | 7 mods, 6 with no conflicts |
+| **Andromeda's Nice tabs** | 🟢 Expected to work | 7 mods, 7 with no conflicts |
 | **Outland and Outer Rim** | 🟢 Expected to work | 4 mods, 4 with no conflicts |
 
 ## Check these

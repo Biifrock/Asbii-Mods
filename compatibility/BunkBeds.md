@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Intimacy - Friends n' Lovers](https://steamcommunity.com/sharedfiles/filedetails/?id=3498422643) | 🟢 Expected to work | No conflicts found in the files. |
+| [Intimacy - Friends n' Lovers](https://steamcommunity.com/sharedfiles/filedetails/?id=3498422643) | ✅ Tested | Started and tested together in the game. |
 | [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143) | 🟢 Expected to work | No conflicts found in the files. |
 | [Camping Tent](https://steamcommunity.com/sharedfiles/filedetails/?id=2407128339) | 🟢 Expected to work | No conflicts found in the files. |
 

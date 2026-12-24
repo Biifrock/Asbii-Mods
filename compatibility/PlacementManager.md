@@ -19,8 +19,8 @@ RimWorld 1.7 · Mod version 1.3.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 🟢 Expected to work | No conflicts found in the files. |
-| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | 🟡 Partial | Both change the build and order tools. |
+| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | ✅ Tested | Started and tested together in the game. |
+| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | ✅ Tested | Started and tested together in the game. |
 | [Tucked Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3808739466) | 🟢 Expected to work | No conflicts found in the files. |
 
 ## DLC
