@@ -2,7 +2,7 @@
 
 # Asbii Electromancy: Compatibility
 
-RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 24 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862459772)
+RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862459772)
 
 | Status | Meaning |
 |---|---|
@@ -35,6 +35,107 @@ RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 Needs **Royalty**. Every other DLC is optional.
 
+## Tested by creator
+
+These mods were started and tested in the game together with this one.
+
+| Creator | Tested |
+|---|---|
+| **Oskar Potocki** | ✅ Tested: 72 of 120 mods |
+| **Sarg Bjornson** | ✅ Tested: 1 of 28 mods |
+| **Other creators** | ✅ Tested: 3 mods |
+
+<details><summary>Oskar Potocki: show the list</summary>
+
+- [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+- [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948)
+- [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898)
+- [Vanilla Animals Expanded — Royal Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2858079457)
+- [Vanilla Apparel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814987817)
+- [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/sharedfiles/filedetails/?id=2521176396)
+- [Vanilla Armour Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814988282)
+- [Vanilla Backgrounds Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2775017012)
+- [Vanilla Backstories Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2861806869)
+- [Vanilla Base Generation Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3209927822)
+- [Vanilla Books Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2193152410)
+- [Vanilla Brewing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858)
+- [Vanilla Brewing Expanded - Coffees and Teas](https://steamcommunity.com/sharedfiles/filedetails/?id=2275449762)
+- [Vanilla Chemfuel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473)
+- [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519)
+- [Vanilla Cooking Expanded - Stews](https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965)
+- [Vanilla Cooking Expanded - Sushi](https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170)
+- [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
+- [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+- [Vanilla Factions Expanded - Classical](https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474)
+- [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380)
+- [Vanilla Factions Expanded - Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948)
+- [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119)
+- [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942)
+- [Vanilla Fishing Expanded - Fishing Treasures AddOn](https://steamcommunity.com/sharedfiles/filedetails/?id=2468543398)
+- [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143)
+- [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624)
+- [Vanilla Furniture Expanded - Art](https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023)
+- [Vanilla Furniture Expanded - Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779)
+- [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
+- [Vanilla Furniture Expanded - Power](https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477)
+- [Vanilla Furniture Expanded - Production](https://steamcommunity.com/sharedfiles/filedetails/?id=1880253632)
+- [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149)
+- [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007)
+- [Vanilla Furniture Expanded - Spacer Module](https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079)
+- [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906)
+- [Vanilla Hair Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256)
+- [Vanilla Ideology Expanded - Anima Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2666998627)
+- [Vanilla Ideology Expanded - Dryads](https://steamcommunity.com/sharedfiles/filedetails/?id=2720631512)
+- [Vanilla Ideology Expanded - Hats and Rags](https://steamcommunity.com/sharedfiles/filedetails/?id=2567387768)
+- [Vanilla Ideology Expanded - Icons and Symbols](https://steamcommunity.com/sharedfiles/filedetails/?id=2552609458)
+- [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+- [Vanilla Ideology Expanded - Relics and Artifacts](https://steamcommunity.com/sharedfiles/filedetails/?id=2564895018)
+- [Vanilla Ideology Expanded - Splits and Schisms](https://steamcommunity.com/sharedfiles/filedetails/?id=2573138902)
+- [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763)
+- [Vanilla Outposts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031)
+- [Vanilla Persona Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787)
+- [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)
+- [Vanilla Plants Expanded - More Plants](https://steamcommunity.com/sharedfiles/filedetails/?id=2748889667)
+- [Vanilla Plants Expanded - Succulents](https://steamcommunity.com/sharedfiles/filedetails/?id=2198652536)
+- [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659)
+- [Vanilla Psycasts Expanded - Hemosage](https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478)
+- [Vanilla Psycasts Expanded - Puppeteer](https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606)
+- [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801)
+- [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)
+- [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069)
+- [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324)
+- [Vanilla Textures Expanded - Variations](https://steamcommunity.com/sharedfiles/filedetails/?id=2493234474)
+- [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901)
+- [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655)
+- [Vanilla Vehicles Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3014906877)
+- [Vanilla Vehicles Expanded - Tier 3](https://steamcommunity.com/sharedfiles/filedetails/?id=3047892432)
+- [Vanilla Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814383360)
+- [Vanilla Weapons Expanded - Coilguns](https://steamcommunity.com/sharedfiles/filedetails/?id=2375692535)
+- [Vanilla Weapons Expanded - Frontier](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918139)
+- [Vanilla Weapons Expanded - Grenades](https://steamcommunity.com/sharedfiles/filedetails/?id=2194472657)
+- [Vanilla Weapons Expanded - Heavy Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2329126791)
+- [Vanilla Weapons Expanded - Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=1989352844)
+- [Vanilla Weapons Expanded - Makeshift](https://steamcommunity.com/sharedfiles/filedetails/?id=2419690698)
+- [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354)
+- [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517)
+- [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552)
+
+</details>
+
+<details><summary>Sarg Bjornson: show the list</summary>
+
+- [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)
+
+</details>
+
+<details><summary>Other creators: show the list</summary>
+
+- [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
+- [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187)
+- [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178)
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |
@@ -61,7 +162,7 @@ These 4 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 244 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 243 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -273,7 +374,6 @@ These 4 mods change some of the same parts of the game as this one. That is comm
 - [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
-- [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
 - [Spy Network](https://steamcommunity.com/sharedfiles/filedetails/?id=3610846161)
 - [StK VacDoors](https://steamcommunity.com/sharedfiles/filedetails/?id=3544498707)
 - [Sun Lights no warning (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=3852270303)

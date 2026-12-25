@@ -28,6 +28,20 @@ RimWorld 1.7 · Mod version 0.1.0 · Last reviewed 25 December 2026 · [Steam Wo
 
 Works with or without the DLCs.
 
+## Tested by creator
+
+These mods were started and tested in the game together with this one.
+
+| Creator | Tested |
+|---|---|
+| **breadmo** | ✅ Tested: 1 of 27 mods |
+
+<details><summary>breadmo: show the list</summary>
+
+- [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103)
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |

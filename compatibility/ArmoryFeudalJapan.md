@@ -34,6 +34,20 @@ These extras switch on by themselves when the other mod is active. None of those
 
 Works with or without the DLCs.
 
+## Tested by creator
+
+These mods were started and tested in the game together with this one.
+
+| Creator | Tested |
+|---|---|
+| **breadmo** | ✅ Tested: 1 of 27 mods |
+
+<details><summary>breadmo: show the list</summary>
+
+- [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103)
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |

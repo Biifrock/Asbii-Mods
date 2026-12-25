@@ -2,7 +2,7 @@
 
 # Asbii Framework: Compatibility
 
-RimWorld 1.7 · Mod version 1.12.1 · Last reviewed 24 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3859385486)
+RimWorld 1.7 · Mod version 1.12.1 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3859385486)
 
 | Status | Meaning |
 |---|---|
@@ -27,11 +27,276 @@ RimWorld 1.7 · Mod version 1.12.1 · Last reviewed 24 December 2026 · [Steam W
 
 Works with or without the DLCs.
 
+## Tested by creator
+
+These mods were started and tested in the game together with this one.
+
+| Creator | Tested |
+|---|---|
+| **Meme Goddess** | ✅ Tested: 29 of 29 mods |
+| **Neronix17** | ✅ Tested: 1 of 52 mods |
+| **Oskar Potocki** | ✅ Tested: 120 of 120 mods |
+| **Sarg Bjornson** | ✅ Tested: 3 of 28 mods |
+| **breadmo** | ✅ Tested: 1 of 27 mods |
+| **seobongzu** | ✅ Tested: 1 of 34 mods |
+| **Other creators** | ✅ Tested: 61 mods |
+
+<details><summary>Meme Goddess: show the list</summary>
+
+- [Advanced Cultivation - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3623069749)
+- [Auto-close Letters](https://steamcommunity.com/sharedfiles/filedetails/?id=3006296277)
+- [Blood loss isn't deadly](https://steamcommunity.com/sharedfiles/filedetails/?id=3008534396)
+- [Build From Inventory - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534185281)
+- [Crazy Cat Lady - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3736132171)
+- [Ctrl F - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529520961)
+- [Custom Alerts - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3537847307)
+- [Dual Wield - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3630049419)
+- [Everybody Gets One - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3530806680)
+- [Find / Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3736861965)
+- [Giddy-Up 2 - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3674332861)
+- [Meals On Wheels - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3538082807)
+- [Medical Tab - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3658588582)
+- [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433)
+- [Prisoners Are Not Swines - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3625886335)
+- [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009)
+- [RunAndGun - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3562365100)
+- [Search and Destroy (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3232242247)
+- [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680)
+- [Stockpile Ranking - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3549739420)
+- [TD Enhancement Pack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162)
+- [TD Find Lib - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529443295)
+- [TDS Bug Fixes - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529433984)
+- [Thick Armor - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3531630021)
+- [Toggleable Deep Resource Map](https://steamcommunity.com/sharedfiles/filedetails/?id=3007992575)
+- [Use Bedrolls - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534169351)
+- [What the Hack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848942192)
+- [What the Hack A Little Expansion - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848957993)
+- [What the Hack Expanded - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848962453)
+
+</details>
+
+<details><summary>Neronix17: show the list</summary>
+
+- [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477)
+
+</details>
+
+<details><summary>Oskar Potocki: show the list</summary>
+
+- [Giant imperial turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3406932075)
+- [Progression: Education](https://steamcommunity.com/sharedfiles/filedetails/?id=3590863552)
+- [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
+- [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948)
+- [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898)
+- [Vanilla Animals Expanded — Royal Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2858079457)
+- [Vanilla Animals Expanded — Waste Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2962126499)
+- [Vanilla Anomaly Expanded - Insanity](https://steamcommunity.com/sharedfiles/filedetails/?id=3342412435)
+- [Vanilla Apparel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814987817)
+- [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/sharedfiles/filedetails/?id=2521176396)
+- [Vanilla Armour Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814988282)
+- [Vanilla Aspirations Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3268401022)
+- [Vanilla Backgrounds Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2775017012)
+- [Vanilla Backstories Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2861806869)
+- [Vanilla Base Generation Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3209927822)
+- [Vanilla Books Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2193152410)
+- [Vanilla Brewing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858)
+- [Vanilla Brewing Expanded - Coffees and Teas](https://steamcommunity.com/sharedfiles/filedetails/?id=2275449762)
+- [Vanilla Chemfuel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473)
+- [Vanilla Christmas Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3380695249)
+- [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519)
+- [Vanilla Cooking Expanded - Bakery](https://steamcommunity.com/sharedfiles/filedetails/?id=3590516685)
+- [Vanilla Cooking Expanded - Haute](https://steamcommunity.com/sharedfiles/filedetails/?id=3455694362)
+- [Vanilla Cooking Expanded - Stews](https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965)
+- [Vanilla Cooking Expanded - Sushi](https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170)
+- [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
+- [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+- [Vanilla Factions Expanded - Classical](https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474)
+- [Vanilla Factions Expanded - Deserters](https://steamcommunity.com/sharedfiles/filedetails/?id=3025493377)
+- [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380)
+- [Vanilla Factions Expanded - Insectoids 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431)
+- [Vanilla Factions Expanded - Medieval 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874)
+- [Vanilla Factions Expanded - Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948)
+- [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119)
+- [Vanilla Factions Expanded - Tribals](https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283)
+- [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942)
+- [Vanilla Fishing Expanded - Fishing Treasures AddOn](https://steamcommunity.com/sharedfiles/filedetails/?id=2468543398)
+- [Vanilla Food Variety Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3334272487)
+- [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143)
+- [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624)
+- [Vanilla Furniture Expanded - Art](https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023)
+- [Vanilla Furniture Expanded - Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415)
+- [Vanilla Furniture Expanded - Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779)
+- [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
+- [Vanilla Furniture Expanded - Power](https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477)
+- [Vanilla Furniture Expanded - Production](https://steamcommunity.com/sharedfiles/filedetails/?id=1880253632)
+- [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149)
+- [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007)
+- [Vanilla Furniture Expanded - Spacer Module](https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079)
+- [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906)
+- [Vanilla Genetics Expanded - More Lab Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=2810324444)
+- [Vanilla Gravship Expanded - Chapter 1](https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606)
+- [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423)
+- [Vanilla Hair Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256)
+- [Vanilla Helixien Gas Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2877699803)
+- [Vanilla Ideology Expanded - Anima Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2666998627)
+- [Vanilla Ideology Expanded - Dryads](https://steamcommunity.com/sharedfiles/filedetails/?id=2720631512)
+- [Vanilla Ideology Expanded - Hats and Rags](https://steamcommunity.com/sharedfiles/filedetails/?id=2567387768)
+- [Vanilla Ideology Expanded - Icons and Symbols](https://steamcommunity.com/sharedfiles/filedetails/?id=2552609458)
+- [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+- [Vanilla Ideology Expanded - Relics and Artifacts](https://steamcommunity.com/sharedfiles/filedetails/?id=2564895018)
+- [Vanilla Ideology Expanded - Sophian Style](https://steamcommunity.com/sharedfiles/filedetails/?id=3194606539)
+- [Vanilla Ideology Expanded - Splits and Schisms](https://steamcommunity.com/sharedfiles/filedetails/?id=2573138902)
+- [Vanilla Landmarks Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3656316229)
+- [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763)
+- [Vanilla Outposts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031)
+- [Vanilla Persona Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787)
+- [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)
+- [Vanilla Plants Expanded - Flowers](https://steamcommunity.com/sharedfiles/filedetails/?id=3748351639)
+- [Vanilla Plants Expanded - More Plants](https://steamcommunity.com/sharedfiles/filedetails/?id=2748889667)
+- [Vanilla Plants Expanded - Mushrooms](https://steamcommunity.com/sharedfiles/filedetails/?id=3006389281)
+- [Vanilla Plants Expanded - Succulents](https://steamcommunity.com/sharedfiles/filedetails/?id=2198652536)
+- [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659)
+- [Vanilla Psycasts Expanded - Hemosage](https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478)
+- [Vanilla Psycasts Expanded - Puppeteer](https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606)
+- [Vanilla Quests Expanded - Ancients](https://steamcommunity.com/sharedfiles/filedetails/?id=3618306875)
+- [Vanilla Quests Expanded - Cryptoforge](https://steamcommunity.com/sharedfiles/filedetails/?id=3461526070)
+- [Vanilla Quests Expanded - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3497226454)
+- [Vanilla Quests Expanded - Drone Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3733951755)
+- [Vanilla Quests Expanded - The Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=3411401573)
+- [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801)
+- [Vanilla Races Expanded - Archon](https://steamcommunity.com/sharedfiles/filedetails/?id=3067715093)
+- [Vanilla Races Expanded - Custom Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2917311689)
+- [Vanilla Races Expanded - Fungoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3042690053)
+- [Vanilla Races Expanded - Genie](https://steamcommunity.com/sharedfiles/filedetails/?id=2901424072)
+- [Vanilla Races Expanded - Hussar](https://steamcommunity.com/sharedfiles/filedetails/?id=2893586390)
+- [Vanilla Races Expanded - Insector](https://steamcommunity.com/sharedfiles/filedetails/?id=3260509684)
+- [Vanilla Races Expanded - Lycanthrope](https://steamcommunity.com/sharedfiles/filedetails/?id=3114453100)
+- [Vanilla Races Expanded - Phytokin](https://steamcommunity.com/sharedfiles/filedetails/?id=2927323805)
+- [Vanilla Races Expanded - Pigskin](https://steamcommunity.com/sharedfiles/filedetails/?id=3164798809)
+- [Vanilla Races Expanded - Sanguophage](https://steamcommunity.com/sharedfiles/filedetails/?id=2963116383)
+- [Vanilla Races Expanded - Saurid](https://steamcommunity.com/sharedfiles/filedetails/?id=2880990495)
+- [Vanilla Races Expanded - Starjack](https://steamcommunity.com/sharedfiles/filedetails/?id=3531912428)
+- [Vanilla Races Expanded - Waster](https://steamcommunity.com/sharedfiles/filedetails/?id=2983471725)
+- [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231)
+- [Vanilla Recycling Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3155781848)
+- [Vanilla Skills Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3400246558)
+- [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)
+- [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069)
+- [Vanilla Storytellers Expanded - Winston Waves](https://steamcommunity.com/sharedfiles/filedetails/?id=3215569151)
+- [Vanilla Temperature Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3202046258)
+- [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324)
+- [Vanilla Textures Expanded - (NL) Facial Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2816938779)
+- [Vanilla Textures Expanded - Variations](https://steamcommunity.com/sharedfiles/filedetails/?id=2493234474)
+- [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901)
+- [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655)
+- [Vanilla Vehicles Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3014906877)
+- [Vanilla Vehicles Expanded - Tier 3](https://steamcommunity.com/sharedfiles/filedetails/?id=3047892432)
+- [Vanilla Vehicles Expanded - Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3302208420)
+- [Vanilla Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814383360)
+- [Vanilla Weapons Expanded - Bioferrite](https://steamcommunity.com/sharedfiles/filedetails/?id=3287469135)
+- [Vanilla Weapons Expanded - Coilguns](https://steamcommunity.com/sharedfiles/filedetails/?id=2375692535)
+- [Vanilla Weapons Expanded - Frontier](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918139)
+- [Vanilla Weapons Expanded - Grenades](https://steamcommunity.com/sharedfiles/filedetails/?id=2194472657)
+- [Vanilla Weapons Expanded - Heavy Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2329126791)
+- [Vanilla Weapons Expanded - Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=1989352844)
+- [Vanilla Weapons Expanded - Makeshift](https://steamcommunity.com/sharedfiles/filedetails/?id=2419690698)
+- [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354)
+- [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517)
+- [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552)
+
+</details>
+
+<details><summary>Sarg Bjornson: show the list</summary>
+
+- [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)
+- [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
+
+</details>
+
+<details><summary>breadmo: show the list</summary>
+
+- [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103)
+
+</details>
+
+<details><summary>seobongzu: show the list</summary>
+
+- [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474)
+
+</details>
+
+<details><summary>Other creators: show the list</summary>
+
+- [(1.7) Colonist Portrait UI](https://steamcommunity.com/sharedfiles/filedetails/?id=3830092792)
+- [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
+- [(DHM)BLACK MARKET - TradeNetwork](https://steamcommunity.com/sharedfiles/filedetails/?id=3727592467)
+- [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602)
+- [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359)
+- [Allow Tool - 1.7 Fix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844258762)
+- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
+- [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
+- [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
+- [Camping Tent](https://steamcommunity.com/sharedfiles/filedetails/?id=2407128339)
+- [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848)
+- [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356)
+- [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193)
+- [Damage Indicators (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016331497)
+- [Deep And Deeper](https://steamcommunity.com/sharedfiles/filedetails/?id=3509420021)
+- [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370)
+- [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594)
+- [Dubs Performance Analyzer](https://steamcommunity.com/sharedfiles/filedetails/?id=2038874626)
+- [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)
+- [Intimacy - Friends n' Lovers](https://steamcommunity.com/sharedfiles/filedetails/?id=3498422643)
+- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926)
+- [Memorial Stele](https://steamcommunity.com/sharedfiles/filedetails/?id=3497828669)
+- [Mine Sight](https://steamcommunity.com/sharedfiles/filedetails/?id=3769804600)
+- [Mines 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2503894706)
+- [Missile Girl - Performance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623)
+- [Modern Notifications](https://steamcommunity.com/sharedfiles/filedetails/?id=3752932665)
+- [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
+- [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)
+- [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671)
+- [Nice Bill Tab - Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311)
+- [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902)
+- [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594)
+- [Nice Plants Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3685058533)
+- [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535)
+- [OgreStack](https://steamcommunity.com/sharedfiles/filedetails/?id=1447140290)
+- [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050)
+- [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159)
+- [Prison Commons (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2898000489)
+- [QualityBuilder Unofficial 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087)
+- [RimCities](https://steamcommunity.com/sharedfiles/filedetails/?id=1775170117)
+- [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829)
+- [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027)
+- [RimMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660)
+- [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576)
+- [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
+- [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
+- [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
+- [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
+- [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
+- [Tucked Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3808739466)
+- [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327)
+- [Utility Columns](https://steamcommunity.com/sharedfiles/filedetails/?id=2013476665)
+- [Vanilla Psycasts Expanded - Runesmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3339063087)
+- [Vehicle Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404)
+- [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187)
+- [VPE - Pyromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3785184597)
+- [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120)
+- [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178)
+- [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891)
+- [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182)
+- [Work Tab 1.7 Compatible](https://steamcommunity.com/sharedfiles/filedetails/?id=3823275757)
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |
 |---|---|---|
-| **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 93 with no conflicts |
+| **All Vanilla Expanded mods** | 🟢 Expected to work | 97 mods, 97 with no conflicts |
 | **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work | 31 mods, 31 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work, with exceptions below | 14 mods, 9 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 8 with no conflicts |
@@ -42,7 +307,7 @@ Works with or without the DLCs.
 
 ## Check these
 
-These 42 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 38 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
@@ -86,24 +351,16 @@ These 42 mods change some of the same parts of the game as this one. That is com
 | [The Dead Man's Switch](https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478) | 🟡 Partial | Both change births. |
 | [The Dead Man's Switch - Control Spine](https://steamcommunity.com/sharedfiles/filedetails/?id=3431511558) | 🟡 Partial | Both change how pawns take damage. |
 | [The Dead Man's Switch - Taktikmagier](https://steamcommunity.com/sharedfiles/filedetails/?id=3826500999) | 🟡 Partial | Both change the psycasts gained with a psylink. |
-| [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | 🟡 Partial | Both change resurrection. |
-| [Vanilla Gravship Expanded - Chapter 1](https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606) | 🟡 Partial | Both change the labels drawn over pawns. |
-| [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801) | 🟡 Partial | Both change how heads are chosen. |
-| [Vanilla Races Expanded - Hussar](https://steamcommunity.com/sharedfiles/filedetails/?id=2893586390) | 🟡 Partial | Both change how pawns take damage. |
 
 </details>
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 216 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 163 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
-- [(1.7) Colonist Portrait UI](https://steamcommunity.com/sharedfiles/filedetails/?id=3830092792)
-- [Achtung!](https://steamcommunity.com/sharedfiles/filedetails/?id=730936602)
-- [Adaptive Storage Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359)
 - [Advanced Bridges & Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3590124341)
-- [Allow Tool - 1.7 Fix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844258762)
 - [Ancient amorphous threat](https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985)
 - [Ancient mining industry](https://steamcommunity.com/sharedfiles/filedetails/?id=3141472661)
 - [Ancot Library](https://steamcommunity.com/sharedfiles/filedetails/?id=2988801276)
@@ -124,47 +381,33 @@ These 42 mods change some of the same parts of the game as this one. That is com
 - [(Aya)Aya Premise Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3505571618)
 - [(Aya)Silkiera Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2233666290)
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
-- [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
-- [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
-- [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
 - [Boathouse Doors](https://steamcommunity.com/sharedfiles/filedetails/?id=3309340255)
 - [Body Soft Physics](https://steamcommunity.com/sharedfiles/filedetails/?id=3850963449)
-- [Camping Tent](https://steamcommunity.com/sharedfiles/filedetails/?id=2407128339)
 - [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781)
-- [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848)
 - [Choose Where To Land](https://steamcommunity.com/sharedfiles/filedetails/?id=3537970831)
 - [Cinder Armor For DMS Mech](https://steamcommunity.com/sharedfiles/filedetails/?id=3697648629)
-- [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356)
-- [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193)
 - [Create a Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3852106012)
 - [Creepjoiner: Anomaly Nurse](https://steamcommunity.com/sharedfiles/filedetails/?id=3794410984)
 - [Custom Base Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3813689040)
-- [Damage Indicators (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=2016331497)
 - [Dark Ages : Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628)
 - [Dark Ages : Medieval Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3028566550)
 - [DECO: Doors Expanded Continued Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3743335462)
 - [Decorations and dishes at Gorgeous banquet](https://steamcommunity.com/sharedfiles/filedetails/?id=3027639868)
-- [Deep And Deeper](https://steamcommunity.com/sharedfiles/filedetails/?id=3509420021)
 - [Defensive Network](https://steamcommunity.com/sharedfiles/filedetails/?id=3754128439)
-- [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370)
 - [(DG)Gravship Tactical Holotable](https://steamcommunity.com/sharedfiles/filedetails/?id=3820234401)
 - [(DG)More Door Variants](https://steamcommunity.com/sharedfiles/filedetails/?id=3832293718)
 - [(DG)Simple Washing Machine](https://steamcommunity.com/sharedfiles/filedetails/?id=3820234705)
 - [(DG)Wall Mounted Function Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3807382130)
-- [(DHM)BLACK MARKET - TradeNetwork](https://steamcommunity.com/sharedfiles/filedetails/?id=3727592467)
 - [Directional Lights Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3856055888)
 - [Directional Lights - Lamps](https://steamcommunity.com/sharedfiles/filedetails/?id=3856057600)
 - [DragSelect](https://steamcommunity.com/sharedfiles/filedetails/?id=2599942235)
 - [Electric Fences and Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2138712589)
 - [ExGT Bio Mechanoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3177873316)
-- [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)
 - [Extra Armor For Cinder](https://steamcommunity.com/sharedfiles/filedetails/?id=3572694485)
 - [Faction - Elves](https://steamcommunity.com/sharedfiles/filedetails/?id=3726293423)
 - [Family Dining](https://steamcommunity.com/sharedfiles/filedetails/?id=3856125306)
-- [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477)
 - [Fences And Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012420113)
 - [Floor-Mounted Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3538928291)
 - [Floor-Mounted Fuel Tanks](https://steamcommunity.com/sharedfiles/filedetails/?id=3625783623)
@@ -188,7 +431,6 @@ These 42 mods change some of the same parts of the game as this one. That is com
 - [Hotels and Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3814336747)
 - [HugsLib](https://steamcommunity.com/sharedfiles/filedetails/?id=818773962)
 - [Implants Ripper](https://steamcommunity.com/sharedfiles/filedetails/?id=3801329151)
-- [Intimacy - Friends n' Lovers](https://steamcommunity.com/sharedfiles/filedetails/?id=3498422643)
 - [ISEKAI CREATURES ADD-ON - Isekai RPG Leveling](https://steamcommunity.com/sharedfiles/filedetails/?id=3757560461)
 - [(JF) Geometric Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=2863525144)
 - [(JF) Geometric Floors Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2863904335)
@@ -201,88 +443,59 @@ These 42 mods change some of the same parts of the game as this one. That is com
 - [Mech Charger Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3332603923)
 - [Mechlink Reinforcement](https://steamcommunity.com/sharedfiles/filedetails/?id=3824378660)
 - [Mech Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=3809524119)
-- [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926)
 - [Medieval Overhaul: Adaptive Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3425601715)
 - [Medieval Signs](https://steamcommunity.com/sharedfiles/filedetails/?id=3488857567)
 - [MedPod](https://steamcommunity.com/sharedfiles/filedetails/?id=2153065191)
-- [Memorial Stele](https://steamcommunity.com/sharedfiles/filedetails/?id=3497828669)
 - [MigCorp - Skiptech](https://steamcommunity.com/sharedfiles/filedetails/?id=3626074566)
 - [Milira Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3256974620)
 - [Milira Tech: Milian Modification](https://steamcommunity.com/sharedfiles/filedetails/?id=3496629836)
 - [Mines](https://steamcommunity.com/sharedfiles/filedetails/?id=1545681321)
-- [Mines 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2503894706)
-- [Mine Sight](https://steamcommunity.com/sharedfiles/filedetails/?id=3769804600)
 - [Miniature Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=3579351912)
 - [MinifyEverything](https://steamcommunity.com/sharedfiles/filedetails/?id=872762753)
 - [Misc. Robots](https://steamcommunity.com/sharedfiles/filedetails/?id=724602224)
 - [Misc. Training](https://steamcommunity.com/sharedfiles/filedetails/?id=717575199)
-- [Missile Girl - Performance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623)
 - [Misstall's Armor and Uniforms](https://steamcommunity.com/sharedfiles/filedetails/?id=3333852502)
 - [Misstall's Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3250588215)
 - [Misstall's Vigil Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3473101740)
-- [Modern Notifications](https://steamcommunity.com/sharedfiles/filedetails/?id=3752932665)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
 - [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
-- [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
-- [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)
 - [My Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=3849020284)
 - [NANAME Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3293767181)
 - [NewRatkinPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)
-- [Nice Bill Tab - Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311)
 - [Nivarian Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3624805128)
 - [Nivarian Race: DraconicMilitary](https://steamcommunity.com/sharedfiles/filedetails/?id=3735573834)
 - [(NL) Facial Animation - Experimentals](https://steamcommunity.com/sharedfiles/filedetails/?id=2581693737)
 - [(NL) Facial Animation - WIP](https://steamcommunity.com/sharedfiles/filedetails/?id=1635901197)
 - [Noble and Psycaster Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3800595973)
 - [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111)
-- [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535)
 - [(Og) Repair Your Gear](https://steamcommunity.com/sharedfiles/filedetails/?id=3513376486)
-- [OgreStack](https://steamcommunity.com/sharedfiles/filedetails/?id=1447140290)
 - [One with Death](https://steamcommunity.com/sharedfiles/filedetails/?id=3448902635)
 - [Palace Floors by Ramachandra](https://steamcommunity.com/sharedfiles/filedetails/?id=3582194358)
-- [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050)
 - [Perspective: Buildings (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3346955193)
-- [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433)
-- [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159)
 - [Primitive Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2801265143)
-- [Prison Commons (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2898000489)
 - [Prisoners Dont Have Keys](https://steamcommunity.com/sharedfiles/filedetails/?id=2595360307)
 - [Pumpkin Library](https://steamcommunity.com/sharedfiles/filedetails/?id=3790461769)
-- [QualityBuilder Unofficial 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3512466087)
 - [Quality Colors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3513846773)
 - [Rabbie The Moonrabbit race](https://steamcommunity.com/sharedfiles/filedetails/?id=1837246563)
 - [ReBuild: Doors and Corners](https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980)
 - [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097)
 - [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
-- [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009)
 - [Replimat](https://steamcommunity.com/sharedfiles/filedetails/?id=1715402900)
-- [RimCities](https://steamcommunity.com/sharedfiles/filedetails/?id=1775170117)
-- [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829)
 - [RIM Enchantment Craft](https://steamcommunity.com/sharedfiles/filedetails/?id=3666549755)
-- [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027)
-- [RimMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660)
 - [Rimsenal - Hair pack](https://steamcommunity.com/sharedfiles/filedetails/?id=725949967)
 - [Rimsenal - Security Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736139206)
 - [RimThunder - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3070495204)
 - [RimUnity](https://steamcommunity.com/sharedfiles/filedetails/?id=3819570122)
 - [Security and Blast Doors Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3777106218)
 - [Shadow Monarch](https://steamcommunity.com/sharedfiles/filedetails/?id=3722864624)
-- [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576)
 - [Shella Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2853407446)
 - [Show Me Your Hands](https://steamcommunity.com/sharedfiles/filedetails/?id=2475965842)
 - [Show Me Your Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3738350131)
 - [Shuttle Dock](https://steamcommunity.com/sharedfiles/filedetails/?id=3648642429)
 - [Silversol's maidnoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3565656194)
 - [Simple Doors](https://steamcommunity.com/sharedfiles/filedetails/?id=3767304373)
-- [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
-- [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
-- [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-- [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680)
-- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
-- [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
-- [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
 - [Spy Network](https://steamcommunity.com/sharedfiles/filedetails/?id=3610846161)
 - [Sun Lights no warning (1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=3852270303)
 - [Supply Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3837808326)
@@ -294,23 +507,18 @@ These 42 mods change some of the same parts of the game as this one. That is com
 - [Tilled Soil](https://steamcommunity.com/sharedfiles/filedetails/?id=725747149)
 - [(T) MoreFloors](https://steamcommunity.com/sharedfiles/filedetails/?id=2878200208)
 - [True Levels](https://steamcommunity.com/sharedfiles/filedetails/?id=3827919030)
-- [Tucked Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3808739466)
 - [UNAGI Decorative Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3379047800)
 - [UNAGI Royalty Apparel](https://steamcommunity.com/sharedfiles/filedetails/?id=3352990362)
 - [Universal Mech Charger](https://steamcommunity.com/sharedfiles/filedetails/?id=3330287994)
-- [Utility Columns](https://steamcommunity.com/sharedfiles/filedetails/?id=2013476665)
-- [Vehicle Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404)
 - [Venarium Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3556288602)
 - [Victorian decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828)
 - [Vivi Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3241577976)
 - [Walls are solid](https://steamcommunity.com/sharedfiles/filedetails/?id=2896548513)
 - [Weapon Racks](https://steamcommunity.com/sharedfiles/filedetails/?id=2788630748)
 - [Weathering](https://steamcommunity.com/sharedfiles/filedetails/?id=3850358035)
-- [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182)
 - [Whereabouts](https://steamcommunity.com/sharedfiles/filedetails/?id=3840582908)
 - [Wolfein Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3473140562)
 - [Wolfein Race Gene Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3473178683)
-- [Work Tab 1.7 Compatible](https://steamcommunity.com/sharedfiles/filedetails/?id=3823275757)
 - [World Map in Motion](https://steamcommunity.com/sharedfiles/filedetails/?id=3852466589)
 - [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373)
 - [Yet Another Research Tree (YART)](https://steamcommunity.com/sharedfiles/filedetails/?id=3745434121)
