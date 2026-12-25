@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) | 🟢 Expected to work | No conflicts found in the files. |
+| [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) | ✅ Tested | Started and tested together in the game. |
 | [Allow Tool - 1.7 Fix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844258762) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC

@@ -19,17 +19,17 @@ RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659) | 🟢 Expected to work | No conflicts found in the files. |
-| [Vanilla Psycasts Expanded - Hemosage](https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478) | 🟢 Expected to work | No conflicts found in the files. |
-| [Vanilla Psycasts Expanded - Puppeteer](https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606) | 🟢 Expected to work | No conflicts found in the files. |
-| [Vanilla Psycasts Expanded - Runesmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3339063087) | 🟢 Expected to work | No conflicts found in the files. |
-| [VPE - Pyromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3785184597) | 🟢 Expected to work | No conflicts found in the files. |
+| [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659) | ✅ Tested | Started and tested together in the game. |
+| [Vanilla Psycasts Expanded - Hemosage](https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478) | ✅ Tested | Started and tested together in the game. |
+| [Vanilla Psycasts Expanded - Puppeteer](https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606) | ✅ Tested | Started and tested together in the game. |
+| [Vanilla Psycasts Expanded - Runesmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3339063087) | ✅ Tested | Started and tested together in the game. |
+| [VPE - Pyromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3785184597) | ✅ Tested | Started and tested together in the game. |
 | [VPE - Hydromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3548321563) | 🟢 Expected to work | No conflicts found in the files. |
 | [VPE - Aeromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3548321284) | 🟢 Expected to work | No conflicts found in the files. |
 | [VPE - Geomancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3551731617) | 🟢 Expected to work | No conflicts found in the files. |
-| [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) | 🟢 Expected to work | No conflicts found in the files. |
-| [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | 🟢 Expected to work | No conflicts found in the files. |
-| [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟢 Expected to work | No conflicts found in the files. |
+| [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) | ✅ Tested | Started and tested together in the game. |
+| [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | ✅ Tested | Started and tested together in the game. |
+| [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC
 

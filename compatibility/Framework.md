@@ -32,7 +32,7 @@ Works with or without the DLCs.
 | Family | Status | Reviewed |
 |---|---|---|
 | **Vanilla Expanded mods** | 🟢 Expected to work, with exceptions below | 97 mods, 93 with no conflicts |
-| **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work, with exceptions below | 31 mods, 28 with no conflicts |
+| **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work | 31 mods, 31 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work, with exceptions below | 14 mods, 9 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 8 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
@@ -42,7 +42,7 @@ Works with or without the DLCs.
 
 ## Check these
 
-These 46 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 42 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
@@ -79,7 +79,6 @@ These 46 mods change some of the same parts of the game as this one. That is com
 | [Rim of Evil: Northern Frontier](https://steamcommunity.com/sharedfiles/filedetails/?id=3657594516) | 🟡 Partial | Both change how pawns take damage. |
 | [Rimesis](https://steamcommunity.com/sharedfiles/filedetails/?id=3767949538) | 🟡 Partial | Both change how pawns take damage. |
 | [SakuraSaintess SuccubusLove](https://steamcommunity.com/sharedfiles/filedetails/?id=3811101824) | 🟡 Partial | Both change how abilities are used and births. |
-| [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟡 Partial | Both change how pawns take damage. |
 | [Silversol's Mechanoid Overlord](https://steamcommunity.com/sharedfiles/filedetails/?id=3844811843) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [SimpleBabyCarry](https://steamcommunity.com/sharedfiles/filedetails/?id=3692756679) | 🟡 Partial | Both change how old saves load, the labels drawn over pawns and how pawns take damage. |
 | [StK VacDoors](https://steamcommunity.com/sharedfiles/filedetails/?id=3544498707) | 🟡 Partial | Both change how mods are loaded. |
@@ -89,17 +88,14 @@ These 46 mods change some of the same parts of the game as this one. That is com
 | [The Dead Man's Switch - Taktikmagier](https://steamcommunity.com/sharedfiles/filedetails/?id=3826500999) | 🟡 Partial | Both change the psycasts gained with a psylink. |
 | [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | 🟡 Partial | Both change resurrection. |
 | [Vanilla Gravship Expanded - Chapter 1](https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606) | 🟡 Partial | Both change the labels drawn over pawns. |
-| [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659) | 🟡 Partial | Both change the psycasts gained with a psylink and what happens when a pawn dies. |
 | [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801) | 🟡 Partial | Both change how heads are chosen. |
 | [Vanilla Races Expanded - Hussar](https://steamcommunity.com/sharedfiles/filedetails/?id=2893586390) | 🟡 Partial | Both change how pawns take damage. |
-| [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187) | 🟡 Partial | Both change what happens when a pawn dies. |
-| [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178) | 🟡 Partial | Both change what happens when a pawn dies. |
 
 </details>
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 215 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 216 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -272,6 +268,7 @@ These 46 mods change some of the same parts of the game as this one. That is com
 - [RimUnity](https://steamcommunity.com/sharedfiles/filedetails/?id=3819570122)
 - [Security and Blast Doors Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3777106218)
 - [Shadow Monarch](https://steamcommunity.com/sharedfiles/filedetails/?id=3722864624)
+- [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576)
 - [Shella Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2853407446)
 - [Show Me Your Hands](https://steamcommunity.com/sharedfiles/filedetails/?id=2475965842)
 - [Show Me Your Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3738350131)

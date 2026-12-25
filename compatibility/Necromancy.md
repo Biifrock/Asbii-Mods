@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659) | 🟡 Partial | Both change what happens when a pawn dies. |
+| [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659) | ✅ Tested | Started and tested together in the game. |
 | [Vanilla Psycasts Expanded - Hemosage](https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Psycasts Expanded - Puppeteer](https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Psycasts Expanded - Runesmith](https://steamcommunity.com/sharedfiles/filedetails/?id=3339063087) | 🟢 Expected to work | No conflicts found in the files. |
@@ -40,7 +40,7 @@ Needs **Royalty**. Every other DLC is optional.
 | Family | Status | Reviewed |
 |---|---|---|
 | **All Vanilla Expanded mods** | 🟢 Expected to work | 97 mods, 97 with no conflicts |
-| **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work, with exceptions below | 31 mods, 28 with no conflicts |
+| **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work, with exceptions below | 31 mods, 29 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work, with exceptions below | 14 mods, 13 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
