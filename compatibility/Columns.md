@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.2.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Utility Columns](https://steamcommunity.com/sharedfiles/filedetails/?id=2013476665) | ✅ Tested | Started and tested together in the game. |
+| [Utility Columns](https://steamcommunity.com/sharedfiles/filedetails/?id=2013476665) | 🟢 Expected to work | No conflicts found in the files. |
 | [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624) | ✅ Tested | Started and tested together in the game. |
 
 ## DLC

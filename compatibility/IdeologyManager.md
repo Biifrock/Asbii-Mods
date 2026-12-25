@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) | 🟢 Expected to work | No conflicts found in the files. |
-| [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) | ✅ Tested | Started and tested together in the game. |
+| [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) | 🟢 Expected to work | No conflicts found in the files. |
 
 ## DLC
 

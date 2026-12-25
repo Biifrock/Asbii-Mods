@@ -19,7 +19,7 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 24 December 2026 · [Steam Wo
 
 | Mod | Status | Notes |
 |---|---|---|
-| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657) | ✅ Tested | Started and tested together in the game. |
+| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657) | 🟢 Expected to work | No conflicts found in the files. |
 
 ## DLC
 
