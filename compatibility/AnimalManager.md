@@ -21,7 +21,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 24 December 2026 · [Steam Wo
 |---|---|---|
 | [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535) | ✅ Tested | Started and tested together in the game. |
 | [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345) | ✅ Tested | Started and tested together in the game. |
-| [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | 🟢 Expected to work | No conflicts found in the files. |
+| [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) | ✅ Tested | Started and tested together in the game. |
 
 ## Built-in support
 
