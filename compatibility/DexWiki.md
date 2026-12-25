@@ -32,12 +32,29 @@ These mods were started and tested in the game together with this one.
 
 | Creator | Tested |
 |---|---|
-| **Neronix17** | ✅ Tested: 1 of 52 mods |
+| **Neronix17** | ✅ Tested: 17 of 52 mods |
 | **Oskar Potocki** | ✅ Tested: 120 of 120 mods |
+| **Sarg Bjornson** | ✅ Tested: 28 of 28 mods |
 
 <details><summary>Neronix17: show the list</summary>
 
+- [Air Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=2999510318)
 - [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477)
+- [Micro Comms Console](https://steamcommunity.com/sharedfiles/filedetails/?id=2951438731)
+- [Outer Rim - Separatists](https://steamcommunity.com/sharedfiles/filedetails/?id=3097604003)
+- [Outland - Motz Coalition](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780788)
+- [Outland - Redburn Pact](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780900)
+- [Outland - Toxic Forest](https://steamcommunity.com/sharedfiles/filedetails/?id=2985460903)
+- [Outland - Vathun Nobles](https://steamcommunity.com/sharedfiles/filedetails/?id=3024247203)
+- [Pawn Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=3095722491)
+- [Psysight](https://steamcommunity.com/sharedfiles/filedetails/?id=2842840009)
+- [Rim-Effect Renegade: Asari and Reapers](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370728)
+- [Rim-Effect Renegade: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370247)
+- [Rim-Effect Renegade: Drell](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371103)
+- [Rim-Effect Renegade: Extended Cut](https://steamcommunity.com/sharedfiles/filedetails/?id=3473382290)
+- [Rim-Effect Renegade: N7](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371554)
+- [Subpersona Shells](https://steamcommunity.com/sharedfiles/filedetails/?id=2771583816)
+- [Xeva's Rimhair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223992)
 
 </details>
 
@@ -166,6 +183,39 @@ These mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Sarg Bjornson: show the list</summary>
+
+- [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856)
+- [Alpha Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464)
+- [Alpha Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673)
+- [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677)
+- [Alpha Books](https://steamcommunity.com/sharedfiles/filedetails/?id=3403180654)
+- [Alpha Crafts](https://steamcommunity.com/sharedfiles/filedetails/?id=3382446150)
+- [Alpha Genes](https://steamcommunity.com/sharedfiles/filedetails/?id=2891845502)
+- [Alpha Implants](https://steamcommunity.com/sharedfiles/filedetails/?id=3275091331)
+- [Alpha Mechs](https://steamcommunity.com/sharedfiles/filedetails/?id=2973169158)
+- [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+- [Alpha Prefabs](https://steamcommunity.com/sharedfiles/filedetails/?id=3070780021)
+- [Alpha Props - Parks and Gardens](https://steamcommunity.com/sharedfiles/filedetails/?id=3146268928)
+- [Alpha Props - Ship Parts](https://steamcommunity.com/sharedfiles/filedetails/?id=3221222211)
+- [Alpha Random](https://steamcommunity.com/sharedfiles/filedetails/?id=3642631969)
+- [Alpha Skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3448953006)
+- [Alpha Vehicles - Age of Sail](https://steamcommunity.com/sharedfiles/filedetails/?id=3177395100)
+- [Alpha Vehicles - Early Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=3337198188)
+- [Alpha Vehicles - Early Flight](https://steamcommunity.com/sharedfiles/filedetails/?id=3746459582)
+- [Alpha Vehicles - Neolithic](https://steamcommunity.com/sharedfiles/filedetails/?id=3028675048)
+- [Better ground-penetrating scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3203274131)
+- [Colored deep resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3203269467)
+- [Erin's Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2463358089)
+- [Jewelry](https://steamcommunity.com/sharedfiles/filedetails/?id=3203280763)
+- [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938)
+- [Smart Odyssey](https://steamcommunity.com/sharedfiles/filedetails/?id=3522762411)
+- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
+- [The Joris Experience](https://steamcommunity.com/sharedfiles/filedetails/?id=2469797693)
+- [What's for sale?](https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064)
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |
@@ -190,7 +240,7 @@ These 2 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 246 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 245 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -401,7 +451,6 @@ These 2 mods change some of the same parts of the game as this one. That is comm
 - [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
 - [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
 - [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680)
-- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
 - [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)

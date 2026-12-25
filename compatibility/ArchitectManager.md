@@ -49,7 +49,65 @@ These mods were started and tested in the game together with this one.
 
 | Creator | Tested |
 |---|---|
+| **Neronix17** | ✅ Tested: 52 of 52 mods |
 | **Oskar Potocki** | ✅ Tested: 120 of 120 mods |
+
+<details><summary>Neronix17: show the list</summary>
+
+- [Air Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=2999510318)
+- [Archotech Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=2995858859)
+- [Asimov](https://steamcommunity.com/sharedfiles/filedetails/?id=3096481956)
+- [Celestials](https://steamcommunity.com/sharedfiles/filedetails/?id=2483263407)
+- [Character Editor Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2855844396)
+- [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477)
+- [Geothermal Coolers](https://steamcommunity.com/sharedfiles/filedetails/?id=2554535077)
+- [Hair Extensions](https://steamcommunity.com/sharedfiles/filedetails/?id=2295386535)
+- [Mechadroids](https://steamcommunity.com/sharedfiles/filedetails/?id=2209025387)
+- [Micro Comms Console](https://steamcommunity.com/sharedfiles/filedetails/?id=2951438731)
+- [Outer Rim - Chiss Ascendancy](https://steamcommunity.com/sharedfiles/filedetails/?id=2919962538)
+- [Outer Rim - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2919227155)
+- [Outer Rim - Droid Depot](https://steamcommunity.com/sharedfiles/filedetails/?id=3096501398)
+- [Outer Rim - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2919553599)
+- [Outer Rim - Galactic Diversity](https://steamcommunity.com/sharedfiles/filedetails/?id=2980427615)
+- [Outer Rim - Galactic Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2919248699)
+- [Outer Rim - Galactic Republic](https://steamcommunity.com/sharedfiles/filedetails/?id=2971930101)
+- [Outer Rim - Mandalore](https://steamcommunity.com/sharedfiles/filedetails/?id=2920516629)
+- [Outer Rim - Old Republic](https://steamcommunity.com/sharedfiles/filedetails/?id=2926855407)
+- [Outer Rim - Rebel Alliance](https://steamcommunity.com/sharedfiles/filedetails/?id=2919249903)
+- [Outer Rim - Separatists](https://steamcommunity.com/sharedfiles/filedetails/?id=3097604003)
+- [Outer Rim - Soundtrack](https://steamcommunity.com/sharedfiles/filedetails/?id=2435119218)
+- [Outland - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2755501685)
+- [Outland - Eastborn Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2755502128)
+- [Outland - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2897435739)
+- [Outland - Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=2910172297)
+- [Outland - More Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=2873199953)
+- [Outland - Motz Coalition](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780788)
+- [Outland - Redburn Pact](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780900)
+- [Outland - Terrain](https://steamcommunity.com/sharedfiles/filedetails/?id=2850840457)
+- [Outland - Toxic Forest](https://steamcommunity.com/sharedfiles/filedetails/?id=2985460903)
+- [Outland - Vathun Nobles](https://steamcommunity.com/sharedfiles/filedetails/?id=3024247203)
+- [Pawn Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=3095722491)
+- [Psysight](https://steamcommunity.com/sharedfiles/filedetails/?id=2842840009)
+- [ReSplice: Charmweavers](https://steamcommunity.com/sharedfiles/filedetails/?id=3131996691)
+- [Rim-Effect Renegade: Asari and Reapers](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370728)
+- [Rim-Effect Renegade: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370247)
+- [Rim-Effect Renegade: Drell](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371103)
+- [Rim-Effect Renegade: Extended Cut](https://steamcommunity.com/sharedfiles/filedetails/?id=3473382290)
+- [Rim-Effect Renegade: N7](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371554)
+- [Rimsenal Hair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2747368450)
+- [Seamless Embrasures](https://steamcommunity.com/sharedfiles/filedetails/?id=2290689449)
+- [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802)
+- [Subpersona Shells](https://steamcommunity.com/sharedfiles/filedetails/?id=2771583816)
+- [Tabula Rasa](https://steamcommunity.com/sharedfiles/filedetails/?id=1660622094)
+- [Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414)
+- [Vanilla Beards Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2777098392)
+- [Vanilla Hair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2748834409)
+- [Vanilla Pawns Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2275310562)
+- [Won Hair Men Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223302)
+- [Won Hair Women Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223639)
+- [Xeva's Rimhair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223992)
+
+</details>
 
 <details><summary>Oskar Potocki: show the list</summary>
 
@@ -206,7 +264,7 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 237 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 235 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -279,7 +337,6 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 - [Extra Armor For Cinder](https://steamcommunity.com/sharedfiles/filedetails/?id=3572694485)
 - [Faction - Elves](https://steamcommunity.com/sharedfiles/filedetails/?id=3726293423)
 - [Family Dining](https://steamcommunity.com/sharedfiles/filedetails/?id=3856125306)
-- [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477)
 - [Fences And Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012420113)
 - [Floor-Mounted Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3538928291)
 - [Floor-Mounted Fuel Tanks](https://steamcommunity.com/sharedfiles/filedetails/?id=3625783623)
@@ -420,7 +477,6 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 - [Supply Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3837808326)
 - [Sylvie Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3689224250)
 - [SZ_Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=1874668171)
-- [Tabula Rasa](https://steamcommunity.com/sharedfiles/filedetails/?id=1660622094)
 - [Tavern](https://steamcommunity.com/sharedfiles/filedetails/?id=3775694305)
 - [The Profaned](https://steamcommunity.com/sharedfiles/filedetails/?id=3202008037)
 - [Tilled Soil](https://steamcommunity.com/sharedfiles/filedetails/?id=725747149)
