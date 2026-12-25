@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 25 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219) | ✅ Tested | Started and tested together in the game. |
-| [Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802) | 🟢 Expected to work | No conflicts found in the files. |
+| [Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802) | ✅ Tested | Started and tested together in the game. |
 | [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | 🟢 Expected to work | No conflicts found in the files. |
 | [ModularWeapons 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3497834944) | 🟢 Expected to work | No conflicts found in the files. |
 

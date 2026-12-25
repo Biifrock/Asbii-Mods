@@ -30,6 +30,7 @@ RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 25 December 2026 · [Steam Wo
 | [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) | 🟢 Expected to work | No conflicts found in the files. |
 | [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | 🟢 Expected to work | No conflicts found in the files. |
 | [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟢 Expected to work | No conflicts found in the files. |
+| [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664) | ✅ Tested | Tested together in the game. MANA ODYSSEY also renames "psylink" to "mana link" and "psycasts" to "mana arts" in the texts of this mod. You can turn that off in its options. |
 
 ## DLC
 
@@ -189,7 +190,7 @@ These 10 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 241 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 240 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -303,7 +304,6 @@ These 10 mods change some of the same parts of the game as this one. That is com
 - [LightsOut](https://steamcommunity.com/sharedfiles/filedetails/?id=2584269293)
 - [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557)
 - [Magical Decor Compilation](https://steamcommunity.com/sharedfiles/filedetails/?id=3726648335)
-- [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664)
 - [Map Preview](https://steamcommunity.com/sharedfiles/filedetails/?id=2800857642)
 - [Maru Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2817638066)
 - [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3365118555)

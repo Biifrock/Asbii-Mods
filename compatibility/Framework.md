@@ -39,7 +39,7 @@ These mods were started and tested in the game together with this one.
 | **Sarg Bjornson** | ✅ Tested: 3 of 28 mods |
 | **breadmo** | ✅ Tested: 1 of 27 mods |
 | **seobongzu** | ✅ Tested: 1 of 34 mods |
-| **Other creators** | ✅ Tested: 61 mods |
+| **Other creators** | ✅ Tested: 62 mods |
 
 <details><summary>Meme Goddess: show the list</summary>
 
@@ -248,6 +248,7 @@ These mods were started and tested in the game together with this one.
 - [Dubs Performance Analyzer](https://steamcommunity.com/sharedfiles/filedetails/?id=2038874626)
 - [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)
 - [Intimacy - Friends n' Lovers](https://steamcommunity.com/sharedfiles/filedetails/?id=3498422643)
+- [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664)
 - [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926)
 - [Memorial Stele](https://steamcommunity.com/sharedfiles/filedetails/?id=3497828669)
 - [Mine Sight](https://steamcommunity.com/sharedfiles/filedetails/?id=3769804600)
@@ -307,7 +308,7 @@ These mods were started and tested in the game together with this one.
 
 ## Check these
 
-These 38 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 37 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 <details><summary>Show the list</summary>
 
@@ -334,7 +335,6 @@ These 38 mods change some of the same parts of the game as this one. That is com
 | [Kiiro Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2988200143) | 🟡 Partial | Both change the labels drawn over pawns. |
 | [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | 🟡 Partial | Both change how mods are loaded. |
 | [Lord of the Mysteries](https://steamcommunity.com/sharedfiles/filedetails/?id=3809971059) | 🟡 Partial | Both change what happens when a pawn dies, how abilities are used, how pawns take damage and other features. |
-| [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664) | 🟡 Partial | Both change the psycasts gained with a psylink. |
 | [Mimic Slime - Deliria](https://steamcommunity.com/sharedfiles/filedetails/?id=3636189401) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864) | 🟡 Partial | Both change what happens when a pawn dies. |
 | [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219) | 🟡 Partial | Both change equipping weapons and how pawns take damage. |

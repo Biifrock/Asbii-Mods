@@ -30,6 +30,7 @@ RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 25 December 2026 · [Steam Wo
 | [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) | 🟢 Expected to work | No conflicts found in the files. |
 | [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | 🟢 Expected to work | No conflicts found in the files. |
 | [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟡 Partial | Both change how pawns take damage. |
+| [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664) | ✅ Tested | Tested together in the game. MANA ODYSSEY also renames "psylink" to "mana link" and "psycasts" to "mana arts" in the texts of this mod. You can turn that off in its options. |
 
 ## Built-in support
 
@@ -47,10 +48,12 @@ These mods were started and tested in the game together with this one.
 
 | Creator | Tested |
 |---|---|
-| **Oskar Potocki** | ✅ Tested: 70 of 120 mods |
+| **Oskar Potocki** | ✅ Tested: 85 of 120 mods |
 
 <details><summary>Oskar Potocki: show the list</summary>
 
+- [Giant imperial turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3406932075)
+- [Progression: Education](https://steamcommunity.com/sharedfiles/filedetails/?id=3590863552)
 - [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657)
 - [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948)
 - [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898)
@@ -65,7 +68,10 @@ These mods were started and tested in the game together with this one.
 - [Vanilla Brewing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858)
 - [Vanilla Brewing Expanded - Coffees and Teas](https://steamcommunity.com/sharedfiles/filedetails/?id=2275449762)
 - [Vanilla Chemfuel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473)
+- [Vanilla Christmas Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3380695249)
 - [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519)
+- [Vanilla Cooking Expanded - Bakery](https://steamcommunity.com/sharedfiles/filedetails/?id=3590516685)
+- [Vanilla Cooking Expanded - Haute](https://steamcommunity.com/sharedfiles/filedetails/?id=3455694362)
 - [Vanilla Cooking Expanded - Stews](https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965)
 - [Vanilla Cooking Expanded - Sushi](https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170)
 - [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742)
@@ -79,6 +85,7 @@ These mods were started and tested in the game together with this one.
 - [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143)
 - [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624)
 - [Vanilla Furniture Expanded - Art](https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023)
+- [Vanilla Furniture Expanded - Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415)
 - [Vanilla Furniture Expanded - Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779)
 - [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
 - [Vanilla Furniture Expanded - Power](https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477)
@@ -87,6 +94,8 @@ These mods were started and tested in the game together with this one.
 - [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007)
 - [Vanilla Furniture Expanded - Spacer Module](https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079)
 - [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906)
+- [Vanilla Genetics Expanded - More Lab Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=2810324444)
+- [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423)
 - [Vanilla Hair Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256)
 - [Vanilla Ideology Expanded - Anima Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2666998627)
 - [Vanilla Ideology Expanded - Dryads](https://steamcommunity.com/sharedfiles/filedetails/?id=2720631512)
@@ -95,14 +104,21 @@ These mods were started and tested in the game together with this one.
 - [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 - [Vanilla Ideology Expanded - Relics and Artifacts](https://steamcommunity.com/sharedfiles/filedetails/?id=2564895018)
 - [Vanilla Ideology Expanded - Splits and Schisms](https://steamcommunity.com/sharedfiles/filedetails/?id=2573138902)
+- [Vanilla Landmarks Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3656316229)
 - [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763)
 - [Vanilla Outposts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031)
 - [Vanilla Persona Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787)
 - [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522)
+- [Vanilla Plants Expanded - Flowers](https://steamcommunity.com/sharedfiles/filedetails/?id=3748351639)
 - [Vanilla Plants Expanded - More Plants](https://steamcommunity.com/sharedfiles/filedetails/?id=2748889667)
 - [Vanilla Plants Expanded - Succulents](https://steamcommunity.com/sharedfiles/filedetails/?id=2198652536)
 - [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659)
+- [Vanilla Quests Expanded - Ancients](https://steamcommunity.com/sharedfiles/filedetails/?id=3618306875)
+- [Vanilla Quests Expanded - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3497226454)
+- [Vanilla Quests Expanded - Drone Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3733951755)
 - [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801)
+- [Vanilla Races Expanded - Starjack](https://steamcommunity.com/sharedfiles/filedetails/?id=3531912428)
+- [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231)
 - [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083)
 - [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069)
 - [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324)
@@ -165,7 +181,7 @@ These 15 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 235 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 234 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -277,7 +293,6 @@ These 15 mods change some of the same parts of the game as this one. That is com
 - [LightsOut](https://steamcommunity.com/sharedfiles/filedetails/?id=2584269293)
 - [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557)
 - [Magical Decor Compilation](https://steamcommunity.com/sharedfiles/filedetails/?id=3726648335)
-- [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664)
 - [Map Preview](https://steamcommunity.com/sharedfiles/filedetails/?id=2800857642)
 - [Maru Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2817638066)
 - [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3365118555)

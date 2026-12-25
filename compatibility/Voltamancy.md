@@ -30,6 +30,7 @@ RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 25 December 2026 · [Steam Wo
 | [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) | 🟢 Expected to work | No conflicts found in the files. |
 | [VPE Classes - Paladin](https://steamcommunity.com/sharedfiles/filedetails/?id=3803509891) | 🟢 Expected to work | No conflicts found in the files. |
 | [Shadow Slave Psycasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834276576) | 🟢 Expected to work | No conflicts found in the files. |
+| [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664) | ✅ Tested | Tested together in the game. MANA ODYSSEY also renames "psylink" to "mana link" and "psycasts" to "mana arts" in the texts of this mod. You can turn that off in its options. |
 
 ## DLC
 
@@ -133,7 +134,7 @@ These mods were started and tested in the game together with this one.
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 248 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 247 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -251,7 +252,6 @@ These mods were started and tested in the game together with this one.
 - [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557)
 - [Lord of the Mysteries](https://steamcommunity.com/sharedfiles/filedetails/?id=3809971059)
 - [Magical Decor Compilation](https://steamcommunity.com/sharedfiles/filedetails/?id=3726648335)
-- [MANA ODYSSEY](https://steamcommunity.com/sharedfiles/filedetails/?id=3846855664)
 - [Map Preview](https://steamcommunity.com/sharedfiles/filedetails/?id=2800857642)
 - [Maru Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2817638066)
 - [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3365118555)
