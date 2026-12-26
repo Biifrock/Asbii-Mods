@@ -42,7 +42,9 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
-- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **All 29 mods by Meme Goddess work with this mod.**
+- ✅ **All 27 mods by breadmo work with this mod.**
 
 ### Psycast mods by these creators
 
@@ -236,7 +238,7 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>seobongzu: 28 mods that work</summary>
+<details><summary>seobongzu: 30 mods that work</summary>
 
 - ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
 - ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
@@ -247,6 +249,8 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
 - ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
 - ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544) works
+- ✅ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816) works
 - ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
 - ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
 - ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
@@ -268,10 +272,74 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
 - ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
 - ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
-- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
-- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
 - ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
 - ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
+<details><summary>Meme Goddess: 29 mods that work</summary>
+
+- ✅ [Advanced Cultivation - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3623069749) works
+- ✅ [Auto-close Letters](https://steamcommunity.com/sharedfiles/filedetails/?id=3006296277) works
+- ✅ [Blood loss isn't deadly](https://steamcommunity.com/sharedfiles/filedetails/?id=3008534396) works
+- ✅ [Build From Inventory - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534185281) works
+- ✅ [Crazy Cat Lady - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3736132171) works
+- ✅ [Ctrl F - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529520961) works
+- ✅ [Custom Alerts - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3537847307) works
+- ✅ [Dual Wield - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3630049419) works
+- ✅ [Everybody Gets One - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3530806680) works
+- ✅ [Find / Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3736861965) works
+- ✅ [Giddy-Up 2 - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3674332861) works
+- ✅ [Meals On Wheels - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3538082807) works
+- ✅ [Medical Tab - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3658588582) works
+- ✅ [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) works
+- ✅ [Prisoners Are Not Swines - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3625886335) works
+- ✅ [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) works
+- ✅ [RunAndGun - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3562365100) works
+- ✅ [Search and Destroy (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3232242247) works
+- ✅ [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) works
+- ✅ [Stockpile Ranking - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3549739420) works
+- ✅ [TD Enhancement Pack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162) works
+- ✅ [TD Find Lib - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529443295) works
+- ✅ [TDS Bug Fixes - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529433984) works
+- ✅ [Thick Armor - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3531630021) works
+- ✅ [Toggleable Deep Resource Map](https://steamcommunity.com/sharedfiles/filedetails/?id=3007992575) works
+- ✅ [Use Bedrolls - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534169351) works
+- ✅ [What the Hack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848942192) works
+- ✅ [What the Hack A Little Expansion - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848957993) works
+- ✅ [What the Hack Expanded - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848962453) works
+
+</details>
+
+<details><summary>breadmo: 27 mods that work</summary>
+
+- ✅ [(SSR)Beautiful Body 身形美化](https://steamcommunity.com/sharedfiles/filedetails/?id=2985408740) works
+- ✅ [(SSR)Solar System Republic Vehicles Part 太阳系共和国载具拓展包](https://steamcommunity.com/sharedfiles/filedetails/?id=3021159583) works
+- ✅ [Ancient amorphous threat](https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985) works
+- ✅ [Ancient hydroponic farm facilities](https://steamcommunity.com/sharedfiles/filedetails/?id=3075384838) works
+- ✅ [Ancient mining industry](https://steamcommunity.com/sharedfiles/filedetails/?id=3141472661) works
+- ✅ [Ancient urban ruins](https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206) works
+- ✅ [Ascension Megacorp](https://steamcommunity.com/sharedfiles/filedetails/?id=3678583415) works
+- ✅ [CeleTech Arsenal MKIII](https://steamcommunity.com/sharedfiles/filedetails/?id=3446237098) works
+- ✅ [Cinders of the Embergarden](https://steamcommunity.com/sharedfiles/filedetails/?id=3421959154) works
+- ✅ [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) works
+- ✅ [Decorations and dishes at Gorgeous banquet](https://steamcommunity.com/sharedfiles/filedetails/?id=3027639868) works
+- ✅ [ExGT Bio Mechanoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3177873316) works
+- ✅ [Giant autocannon turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3145966114) works
+- ✅ [Giant uranium slug turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3133170765) works
+- ✅ [Glitterworld Destroyer 5 - Mechanoid Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550544871) works
+- ✅ [Glitterworld Destroyer 5 Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3550578949) works
+- ✅ [Metalhorror Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3223107890) works
+- ✅ [The Dead Man's Switch - AncientCorps](https://steamcommunity.com/sharedfiles/filedetails/?id=3469398006) works
+- ✅ [The Dead Man's Switch - Expedition](https://steamcommunity.com/sharedfiles/filedetails/?id=3689879335) works
+- ✅ [The Dead Man's Switch - MobileDragoon](https://steamcommunity.com/sharedfiles/filedetails/?id=3377130226) works
+- ✅ [The Dead Man's Switch - Synthetic](https://steamcommunity.com/sharedfiles/filedetails/?id=3374615241) works
+- ✅ [The Dead Man's Switch - Synthriada](https://steamcommunity.com/sharedfiles/filedetails/?id=3835512735) works
+- ✅ [The Dead Man's Switch II](https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478) works
+- ✅ [Victorian decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828) works
+- ✅ [VNPE RP Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3534603208) works
+- ✅ [Void Extractor虚空提取器](https://steamcommunity.com/sharedfiles/filedetails/?id=3555744865) works
+- ✅ [灵能扩展:机械师战术协议 (Mechanitor Tactical Protocol)](https://steamcommunity.com/sharedfiles/filedetails/?id=3786067817) works
 
 </details>
 
@@ -290,7 +358,7 @@ All of these mods were started and tested in the game together with this one.
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 245 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 233 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -300,9 +368,6 @@ All of these mods were started and tested in the game together with this one.
 - [Adaptive Vehicle Gate 自适应载具门](https://steamcommunity.com/sharedfiles/filedetails/?id=3851653350)
 - [Advanced Bridges & Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3590124341)
 - [Allow Tool - 1.7 Fix (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844258762)
-- [Ancient amorphous threat](https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985)
-- [Ancient mining industry](https://steamcommunity.com/sharedfiles/filedetails/?id=3141472661)
-- [Ancient urban ruins](https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206)
 - [Ancot Library](https://steamcommunity.com/sharedfiles/filedetails/?id=2988801276)
 - [Anomalies Expected](https://steamcommunity.com/sharedfiles/filedetails/?id=3240752689)
 - [Anomalies Expected Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3251944598)
@@ -313,7 +378,6 @@ All of these mods were started and tested in the game together with this one.
 - [Architecture of the Rim (incl. corners)](https://steamcommunity.com/sharedfiles/filedetails/?id=3330807313)
 - [A RimWorld of Magic Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3849335575)
 - [(ARY) Automatic Stump Chopping (1.5 to 1.7)](https://steamcommunity.com/sharedfiles/filedetails/?id=3357749890)
-- [Ascension Megacorp](https://steamcommunity.com/sharedfiles/filedetails/?id=3678583415)
 - [Auto Dissector](https://steamcommunity.com/sharedfiles/filedetails/?id=3438175685)
 - [Automatic Parking](https://steamcommunity.com/sharedfiles/filedetails/?id=3365473553)
 - [(AV) Mechanitors Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=3851073971)
@@ -333,12 +397,10 @@ All of these mods were started and tested in the game together with this one.
 - [Camera+](https://steamcommunity.com/sharedfiles/filedetails/?id=867467808)
 - [Camping Tent](https://steamcommunity.com/sharedfiles/filedetails/?id=2407128339)
 - [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781)
-- [CeleTech Arsenal MKIII](https://steamcommunity.com/sharedfiles/filedetails/?id=3446237098)
 - [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848)
 - [ChezhouLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3595247479)
 - [Choose Where To Land](https://steamcommunity.com/sharedfiles/filedetails/?id=3537970831)
 - [Cinder Armor For DMS Mech](https://steamcommunity.com/sharedfiles/filedetails/?id=3697648629)
-- [Cinders of the Embergarden](https://steamcommunity.com/sharedfiles/filedetails/?id=3421959154)
 - [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356)
 - [Colony Dungeon 0.32.94](https://steamcommunity.com/sharedfiles/filedetails/?id=3828091246)
 - [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193)
@@ -349,7 +411,6 @@ All of these mods were started and tested in the game together with this one.
 - [Dark Ages : Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628)
 - [Dark Ages : Medieval Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3028566550)
 - [DECO: Doors Expanded Continued Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3743335462)
-- [Decorations and dishes at Gorgeous banquet](https://steamcommunity.com/sharedfiles/filedetails/?id=3027639868)
 - [Deep And Deeper](https://steamcommunity.com/sharedfiles/filedetails/?id=3509420021)
 - [Defensive Network](https://steamcommunity.com/sharedfiles/filedetails/?id=3754128439)
 - [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370)
@@ -364,7 +425,6 @@ All of these mods were started and tested in the game together with this one.
 - [Draconis Koelime](https://steamcommunity.com/sharedfiles/filedetails/?id=3586338158)
 - [DragSelect](https://steamcommunity.com/sharedfiles/filedetails/?id=2599942235)
 - [Electric Fences and Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2138712589)
-- [ExGT Bio Mechanoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3177873316)
 - [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302)
 - [Extra Armor For Cinder](https://steamcommunity.com/sharedfiles/filedetails/?id=3572694485)
 - [Faction - Elves](https://steamcommunity.com/sharedfiles/filedetails/?id=3726293423)
@@ -459,7 +519,6 @@ All of these mods were started and tested in the game together with this one.
 - [Passer Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3805568727)
 - [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050)
 - [Perspective: Buildings (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3346955193)
-- [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433)
 - [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159)
 - [Primitive Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2801265143)
 - [Prison Commons (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2898000489)
@@ -473,7 +532,6 @@ All of these mods were started and tested in the game together with this one.
 - [ReBuild: Doors and Corners](https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980)
 - [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097)
 - [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
-- [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009)
 - [Replimat](https://steamcommunity.com/sharedfiles/filedetails/?id=1715402900)
 - [RimCities](https://steamcommunity.com/sharedfiles/filedetails/?id=1775170117)
 - [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829)
@@ -500,7 +558,6 @@ All of these mods were started and tested in the game together with this one.
 - [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
 - [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
 - [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-- [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680)
 - [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
@@ -524,7 +581,6 @@ All of these mods were started and tested in the game together with this one.
 - [Utility Columns](https://steamcommunity.com/sharedfiles/filedetails/?id=2013476665)
 - [Vehicle Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404)
 - [Venarium Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3556288602)
-- [Victorian decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828)
 - [Vivi Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3241577976)
 - [Walls are solid](https://steamcommunity.com/sharedfiles/filedetails/?id=2896548513)
 - [Weapon Racks](https://steamcommunity.com/sharedfiles/filedetails/?id=2788630748)

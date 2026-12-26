@@ -51,6 +51,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **85 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **All 52 mods by Neronix17 work with this mod.**
 - ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **All 29 mods by Meme Goddess work with this mod.**
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **1 of the 10 mods by VOID work with this mod.** The others have not been confirmed yet.
 - ✅ **1 of the 9 mods by Jaxe work with this mod.** The others have not been confirmed yet.
@@ -279,6 +280,40 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Meme Goddess: 29 mods that work</summary>
+
+- ✅ [Advanced Cultivation - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3623069749) works
+- ✅ [Auto-close Letters](https://steamcommunity.com/sharedfiles/filedetails/?id=3006296277) works
+- ✅ [Blood loss isn't deadly](https://steamcommunity.com/sharedfiles/filedetails/?id=3008534396) works
+- ✅ [Build From Inventory - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534185281) works
+- ✅ [Crazy Cat Lady - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3736132171) works
+- ✅ [Ctrl F - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529520961) works
+- ✅ [Custom Alerts - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3537847307) works
+- ✅ [Dual Wield - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3630049419) works
+- ✅ [Everybody Gets One - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3530806680) works
+- ✅ [Find / Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3736861965) works
+- ✅ [Giddy-Up 2 - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3674332861) works
+- ✅ [Meals On Wheels - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3538082807) works
+- ✅ [Medical Tab - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3658588582) works
+- ✅ [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) works
+- ✅ [Prisoners Are Not Swines - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3625886335) works
+- ✅ [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) works
+- ✅ [RunAndGun - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3562365100) works
+- ✅ [Search and Destroy (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3232242247) works
+- ✅ [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) works
+- ✅ [Stockpile Ranking - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3549739420) works
+- ✅ [TD Enhancement Pack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162) works
+- ✅ [TD Find Lib - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529443295) works
+- ✅ [TDS Bug Fixes - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529433984) works
+- ✅ [Thick Armor - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3531630021) works
+- ✅ [Toggleable Deep Resource Map](https://steamcommunity.com/sharedfiles/filedetails/?id=3007992575) works
+- ✅ [Use Bedrolls - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534169351) works
+- ✅ [What the Hack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848942192) works
+- ✅ [What the Hack A Little Expansion - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848957993) works
+- ✅ [What the Hack Expanded - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848962453) works
+
+</details>
+
 <details><summary>Sarg Bjornson: 28 mods that work</summary>
 
 - ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
@@ -377,7 +412,7 @@ This mod changes some of the same parts of the game. That is common between mods
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 243 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 240 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -545,7 +580,6 @@ This mod changes some of the same parts of the game. That is common between mods
 - [Passer Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3805568727)
 - [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050)
 - [Perspective: Buildings (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3346955193)
-- [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433)
 - [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159)
 - [Primitive Floors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2801265143)
 - [Prison Commons (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2898000489)
@@ -559,7 +593,6 @@ This mod changes some of the same parts of the game. That is common between mods
 - [ReBuild: Doors and Corners](https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980)
 - [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097)
 - [ReGrowth 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569)
-- [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009)
 - [Replimat](https://steamcommunity.com/sharedfiles/filedetails/?id=1715402900)
 - [RimCities](https://steamcommunity.com/sharedfiles/filedetails/?id=1775170117)
 - [Rimdex](https://steamcommunity.com/sharedfiles/filedetails/?id=3794687829)
@@ -586,7 +619,6 @@ This mod changes some of the same parts of the game. That is common between mods
 - [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
 - [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
 - [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-- [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
 - [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
