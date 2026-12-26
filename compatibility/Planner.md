@@ -31,10 +31,11 @@ Works with or without the DLCs.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
+- ✅ **35 of the 105 mods by ferny work with this mod.** The others have not been confirmed yet.
 - ✅ **35 of the 52 mods by Neronix17 work with this mod.** The others have not been confirmed yet.
 - ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
-- ✅ **1 of the 18 mods by Merthykins work with this mod.** The others have not been confirmed yet.
+- ✅ **Designator Shapes by Merthykins works with this mod.**
 - ✅ **1 of the 2 mods by Scherub work with this mod.** The others have not been confirmed yet.
 
 ### Every mod, one by one
@@ -161,6 +162,46 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354) works
 - ✅ [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517) works
 - ✅ [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552) works
+
+</details>
+
+<details><summary>ferny: 35 mods that work</summary>
+
+- ✅ [Ambiguous Anomaly](https://steamcommunity.com/sharedfiles/filedetails/?id=3266425876) works
+- ✅ [Art-Accurate/Doubled Gene Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3133680465) works
+- ✅ [Basic Dropdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=3455529827) works
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
+- ✅ [Bradson's Main Button Icons (Forked + Expanded)](https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201) works
+- ✅ [Corpse Description Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3639910228) works
+- ✅ [Impassable Containment Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=3222738861) works
+- ✅ [Instant Caravan](https://steamcommunity.com/sharedfiles/filedetails/?id=3165744287) works
+- ✅ [Loading Screen Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=3567860027) works
+- ✅ [More Orders](https://steamcommunity.com/sharedfiles/filedetails/?id=3462617228) works
+- ✅ [More Prop Categories](https://steamcommunity.com/sharedfiles/filedetails/?id=3167021055) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
+- ✅ [Name Your Entities](https://steamcommunity.com/sharedfiles/filedetails/?id=3229905841) works
+- ✅ [Nerfed Fecal Sludge](https://steamcommunity.com/sharedfiles/filedetails/?id=3133620553) works
+- ✅ [No Modlist on Loading](https://steamcommunity.com/sharedfiles/filedetails/?id=3618480405) works
+- ✅ [Perspective Shift](https://steamcommunity.com/sharedfiles/filedetails/?id=3686618980) works
+- ✅ [Progression: Agriculture](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359) works
+- ✅ [Progression: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3301868772) works
+- ✅ [Progression: Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=3239506998) works
+- ✅ [Progression: Gravship](https://steamcommunity.com/sharedfiles/filedetails/?id=3522893553) works
+- ✅ [Progression: Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=3265298940) works
+- ✅ [Progression: Kitchen](https://steamcommunity.com/sharedfiles/filedetails/?id=3424640315) works
+- ✅ [Progression: Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3453408412) works
+- ✅ [Progression: Scenarios](https://steamcommunity.com/sharedfiles/filedetails/?id=3378384387) works
+- ✅ [Progression: Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3292746186) works
+- ✅ [Progression: Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3361425712) works
+- ✅ [Progression: Temperature](https://steamcommunity.com/sharedfiles/filedetails/?id=3253283971) works
+- ✅ [Progression: Verticality](https://steamcommunity.com/sharedfiles/filedetails/?id=3416136317) works
+- ✅ [Progression: Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=3270214529) works
+- ✅ [Progression: Worlds](https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993) works
+- ✅ [ReplaceLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3417393194) works
+- ✅ [Resource Delivery Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3696859196) works
+- ✅ [Triumphant Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3647618250) works
+- ✅ [Vanilla Expanded: Hero Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572) works
+- ✅ [Worldbuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833) works
 
 </details>
 
@@ -294,30 +335,13 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Merthykins: 1 mods that work</summary>
+<details><summary>Merthykins: 1 mod that works</summary>
 
 - ✅ [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) works
-- ⬜ [Adjustable Dirt Chance](https://steamcommunity.com/sharedfiles/filedetails/?id=1147244948): not confirmed yet
-- ⬜ [Auto Light Switch](https://steamcommunity.com/sharedfiles/filedetails/?id=1335708049): not confirmed yet
-- ⬜ [Colony Monitor and MiniMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3820370521): not confirmed yet
-- ⬜ [Expanded Context Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1097746843): not confirmed yet
-- ⬜ [Expando Zone](https://steamcommunity.com/sharedfiles/filedetails/?id=1563074051): not confirmed yet
-- ⬜ [Flood Fill Shape](https://steamcommunity.com/sharedfiles/filedetails/?id=3534423645): not confirmed yet
-- ⬜ [Freeform Lines](https://steamcommunity.com/sharedfiles/filedetails/?id=3819995485): not confirmed yet
-- ⬜ [Grids](https://steamcommunity.com/sharedfiles/filedetails/?id=3819995093): not confirmed yet
-- ⬜ [Hexagon Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3538863086): not confirmed yet
-- ⬜ [Midpoint Circle Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533973266): not confirmed yet
-- ⬜ [Mouse Dolly Mapper](https://steamcommunity.com/sharedfiles/filedetails/?id=3534486779): not confirmed yet
-- ⬜ [Queue Commands Button](https://steamcommunity.com/sharedfiles/filedetails/?id=3543691734): not confirmed yet
-- ⬜ [Remove Tutorial Button](https://steamcommunity.com/sharedfiles/filedetails/?id=781505663): not confirmed yet
-- ⬜ [Sun Lamps Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533863758): not confirmed yet
-- ⬜ [Time-of-Day Switches](https://steamcommunity.com/sharedfiles/filedetails/?id=776114412): not confirmed yet
-- ⬜ [Trade Beacon Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533891331): not confirmed yet
-- ⬜ [Zoom Buttons](https://steamcommunity.com/sharedfiles/filedetails/?id=3537410799): not confirmed yet
 
 </details>
 
-<details><summary>Scherub: 1 mods that work</summary>
+<details><summary>Scherub: 1 mod that works</summary>
 
 - ✅ [Planning Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2877392159) works
 - ⬜ [Stonecutting Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2571676542): not confirmed yet
@@ -348,7 +372,7 @@ These 2 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 242 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 240 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -381,7 +405,6 @@ These 2 mods change some of the same parts of the game as this one. That is comm
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
 - [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
 - [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
 - [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
@@ -495,7 +518,6 @@ These 2 mods change some of the same parts of the game as this one. That is comm
 - [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219)
 - [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
 - [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)

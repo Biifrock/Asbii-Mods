@@ -45,8 +45,8 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
-- ✅ **1 of the 14 mods by Dubwise work with this mod.** The others have not been confirmed yet.
-- ✅ **1 of the 8 mods by Andromeda work with this mod.** The others have not been confirmed yet.
+- ✅ **Dubs Mint Menus by Dubwise works with this mod.**
+- ✅ **Nice Plants Menu by Andromeda works with this mod.**
 
 ### Every mod, one by one
 
@@ -370,35 +370,15 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Dubwise: 1 mods that work</summary>
+<details><summary>Dubwise: 1 mod that works</summary>
 
 - ✅ [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) works
-- ⬜ [Dub's Paint Shop](https://steamcommunity.com/sharedfiles/filedetails/?id=1579516669): not confirmed yet
-- ⬜ [Dubs Apparel Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2296697286): not confirmed yet
-- ⬜ [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): not confirmed yet
-- ⬜ [Dubs Bad Hygiene - Thirst](https://steamcommunity.com/sharedfiles/filedetails/?id=2582878800): not confirmed yet
-- ⬜ [Dubs Bad Hygiene Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=2570319432): not confirmed yet
-- ⬜ [Dubs Break Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1722398508): not confirmed yet
-- ⬜ [Dubs Central Heating](https://steamcommunity.com/sharedfiles/filedetails/?id=2619214952): not confirmed yet
-- ⬜ [Dubs Mint Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=1662119905): not confirmed yet
-- ⬜ [Dubs Performance Analyzer](https://steamcommunity.com/sharedfiles/filedetails/?id=2038874626): not confirmed yet
-- ⬜ [Dubs Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): not confirmed yet
-- ⬜ [Dubs Rimkit](https://steamcommunity.com/sharedfiles/filedetails/?id=832333531): not confirmed yet
-- ⬜ [Dubs Skylights](https://steamcommunity.com/sharedfiles/filedetails/?id=833899765): not confirmed yet
-- ⬜ [Rimefeller](https://steamcommunity.com/sharedfiles/filedetails/?id=1321849735): not confirmed yet
 
 </details>
 
-<details><summary>Andromeda: 1 mods that work</summary>
+<details><summary>Andromeda: 1 mod that works</summary>
 
 - ✅ [Nice Plants Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3685058533) works
-- ⬜ [Help me build](https://steamcommunity.com/sharedfiles/filedetails/?id=3534699220): not confirmed yet
-- ⬜ [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671): not confirmed yet
-- ⬜ [Nice Hands Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3302328100): not confirmed yet
-- ⬜ [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902): not confirmed yet
-- ⬜ [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594): not confirmed yet
-- ⬜ [Stack gap](https://steamcommunity.com/sharedfiles/filedetails/?id=3071298014): not confirmed yet
-- ⬜ [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327): not confirmed yet
 
 </details>
 

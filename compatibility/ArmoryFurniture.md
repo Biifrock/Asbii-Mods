@@ -33,6 +33,7 @@ Works with or without the DLCs.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **35 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
+- ✅ **35 of the 105 mods by ferny work with this mod.** The others have not been confirmed yet.
 - ✅ **35 of the 52 mods by Neronix17 work with this mod.** The others have not been confirmed yet.
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
@@ -90,91 +91,46 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Vanilla Textures Expanded - (NL) Facial Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2816938779) works
 - ✅ [Vanilla Vehicles Expanded - Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3302208420) works
 - ✅ [Vanilla Weapons Expanded - Bioferrite](https://steamcommunity.com/sharedfiles/filedetails/?id=3287469135) works
-- ⬜ [Giant imperial turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3406932075): not confirmed yet
-- ⬜ [Progression: Education](https://steamcommunity.com/sharedfiles/filedetails/?id=3590863552): not confirmed yet
-- ⬜ [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657): not confirmed yet
-- ⬜ [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948): not confirmed yet
-- ⬜ [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898): not confirmed yet
-- ⬜ [Vanilla Animals Expanded — Royal Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2858079457): not confirmed yet
-- ⬜ [Vanilla Apparel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814987817): not confirmed yet
-- ⬜ [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/sharedfiles/filedetails/?id=2521176396): not confirmed yet
-- ⬜ [Vanilla Armour Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814988282): not confirmed yet
-- ⬜ [Vanilla Backgrounds Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2775017012): not confirmed yet
-- ⬜ [Vanilla Backstories Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2861806869): not confirmed yet
-- ⬜ [Vanilla Base Generation Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3209927822): not confirmed yet
-- ⬜ [Vanilla Books Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2193152410): not confirmed yet
-- ⬜ [Vanilla Brewing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858): not confirmed yet
-- ⬜ [Vanilla Brewing Expanded - Coffees and Teas](https://steamcommunity.com/sharedfiles/filedetails/?id=2275449762): not confirmed yet
-- ⬜ [Vanilla Chemfuel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473): not confirmed yet
-- ⬜ [Vanilla Christmas Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3380695249): not confirmed yet
-- ⬜ [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519): not confirmed yet
-- ⬜ [Vanilla Cooking Expanded - Bakery](https://steamcommunity.com/sharedfiles/filedetails/?id=3590516685): not confirmed yet
-- ⬜ [Vanilla Cooking Expanded - Haute](https://steamcommunity.com/sharedfiles/filedetails/?id=3455694362): not confirmed yet
-- ⬜ [Vanilla Cooking Expanded - Stews](https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965): not confirmed yet
-- ⬜ [Vanilla Cooking Expanded - Sushi](https://steamcommunity.com/sharedfiles/filedetails/?id=2158539170): not confirmed yet
-- ⬜ [Vanilla Events Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742): not confirmed yet
-- ⬜ [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013): not confirmed yet
-- ⬜ [Vanilla Factions Expanded - Classical](https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474): not confirmed yet
-- ⬜ [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380): not confirmed yet
-- ⬜ [Vanilla Factions Expanded - Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948): not confirmed yet
-- ⬜ [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119): not confirmed yet
-- ⬜ [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942): not confirmed yet
-- ⬜ [Vanilla Fishing Expanded - Fishing Treasures AddOn](https://steamcommunity.com/sharedfiles/filedetails/?id=2468543398): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Architect](https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Art](https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Farming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Power](https://steamcommunity.com/sharedfiles/filedetails/?id=2062943477): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Production](https://steamcommunity.com/sharedfiles/filedetails/?id=1880253632): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007): not confirmed yet
-- ⬜ [Vanilla Furniture Expanded - Spacer Module](https://steamcommunity.com/sharedfiles/filedetails/?id=2028381079): not confirmed yet
-- ⬜ [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906): not confirmed yet
-- ⬜ [Vanilla Genetics Expanded - More Lab Stuff](https://steamcommunity.com/sharedfiles/filedetails/?id=2810324444): not confirmed yet
-- ⬜ [Vanilla Gravship Expanded - Chapter 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423): not confirmed yet
-- ⬜ [Vanilla Hair Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Anima Theme](https://steamcommunity.com/sharedfiles/filedetails/?id=2666998627): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Dryads](https://steamcommunity.com/sharedfiles/filedetails/?id=2720631512): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Hats and Rags](https://steamcommunity.com/sharedfiles/filedetails/?id=2567387768): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Icons and Symbols](https://steamcommunity.com/sharedfiles/filedetails/?id=2552609458): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Relics and Artifacts](https://steamcommunity.com/sharedfiles/filedetails/?id=2564895018): not confirmed yet
-- ⬜ [Vanilla Ideology Expanded - Splits and Schisms](https://steamcommunity.com/sharedfiles/filedetails/?id=2573138902): not confirmed yet
-- ⬜ [Vanilla Landmarks Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3656316229): not confirmed yet
-- ⬜ [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763): not confirmed yet
-- ⬜ [Vanilla Outposts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031): not confirmed yet
-- ⬜ [Vanilla Persona Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787): not confirmed yet
-- ⬜ [Vanilla Plants Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308522): not confirmed yet
-- ⬜ [Vanilla Plants Expanded - Flowers](https://steamcommunity.com/sharedfiles/filedetails/?id=3748351639): not confirmed yet
-- ⬜ [Vanilla Plants Expanded - More Plants](https://steamcommunity.com/sharedfiles/filedetails/?id=2748889667): not confirmed yet
-- ⬜ [Vanilla Plants Expanded - Succulents](https://steamcommunity.com/sharedfiles/filedetails/?id=2198652536): not confirmed yet
-- ⬜ [Vanilla Psycasts Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659): not confirmed yet
-- ⬜ [Vanilla Quests Expanded - Ancients](https://steamcommunity.com/sharedfiles/filedetails/?id=3618306875): not confirmed yet
-- ⬜ [Vanilla Quests Expanded - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3497226454): not confirmed yet
-- ⬜ [Vanilla Quests Expanded - Drone Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3733951755): not confirmed yet
-- ⬜ [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801): not confirmed yet
-- ⬜ [Vanilla Races Expanded - Starjack](https://steamcommunity.com/sharedfiles/filedetails/?id=3531912428): not confirmed yet
-- ⬜ [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231): not confirmed yet
-- ⬜ [Vanilla Social Interactions Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2439736083): not confirmed yet
-- ⬜ [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069): not confirmed yet
-- ⬜ [Vanilla Textures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324): not confirmed yet
-- ⬜ [Vanilla Textures Expanded - Variations](https://steamcommunity.com/sharedfiles/filedetails/?id=2493234474): not confirmed yet
-- ⬜ [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901): not confirmed yet
-- ⬜ [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655): not confirmed yet
-- ⬜ [Vanilla Vehicles Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3014906877): not confirmed yet
-- ⬜ [Vanilla Vehicles Expanded - Tier 3](https://steamcommunity.com/sharedfiles/filedetails/?id=3047892432): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814383360): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Coilguns](https://steamcommunity.com/sharedfiles/filedetails/?id=2375692535): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Frontier](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918139): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Grenades](https://steamcommunity.com/sharedfiles/filedetails/?id=2194472657): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Heavy Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2329126791): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Laser](https://steamcommunity.com/sharedfiles/filedetails/?id=1989352844): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Makeshift](https://steamcommunity.com/sharedfiles/filedetails/?id=2419690698): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517): not confirmed yet
-- ⬜ [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552): not confirmed yet
+
+</details>
+
+<details><summary>ferny: 35 mods that work</summary>
+
+- ✅ [Ambiguous Anomaly](https://steamcommunity.com/sharedfiles/filedetails/?id=3266425876) works
+- ✅ [Art-Accurate/Doubled Gene Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3133680465) works
+- ✅ [Basic Dropdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=3455529827) works
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
+- ✅ [Bradson's Main Button Icons (Forked + Expanded)](https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201) works
+- ✅ [Corpse Description Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3639910228) works
+- ✅ [Impassable Containment Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=3222738861) works
+- ✅ [Instant Caravan](https://steamcommunity.com/sharedfiles/filedetails/?id=3165744287) works
+- ✅ [Loading Screen Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=3567860027) works
+- ✅ [More Orders](https://steamcommunity.com/sharedfiles/filedetails/?id=3462617228) works
+- ✅ [More Prop Categories](https://steamcommunity.com/sharedfiles/filedetails/?id=3167021055) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
+- ✅ [Name Your Entities](https://steamcommunity.com/sharedfiles/filedetails/?id=3229905841) works
+- ✅ [Nerfed Fecal Sludge](https://steamcommunity.com/sharedfiles/filedetails/?id=3133620553) works
+- ✅ [No Modlist on Loading](https://steamcommunity.com/sharedfiles/filedetails/?id=3618480405) works
+- ✅ [Perspective Shift](https://steamcommunity.com/sharedfiles/filedetails/?id=3686618980) works
+- ✅ [Progression: Agriculture](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359) works
+- ✅ [Progression: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3301868772) works
+- ✅ [Progression: Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=3239506998) works
+- ✅ [Progression: Gravship](https://steamcommunity.com/sharedfiles/filedetails/?id=3522893553) works
+- ✅ [Progression: Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=3265298940) works
+- ✅ [Progression: Kitchen](https://steamcommunity.com/sharedfiles/filedetails/?id=3424640315) works
+- ✅ [Progression: Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3453408412) works
+- ✅ [Progression: Scenarios](https://steamcommunity.com/sharedfiles/filedetails/?id=3378384387) works
+- ✅ [Progression: Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3292746186) works
+- ✅ [Progression: Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3361425712) works
+- ✅ [Progression: Temperature](https://steamcommunity.com/sharedfiles/filedetails/?id=3253283971) works
+- ✅ [Progression: Verticality](https://steamcommunity.com/sharedfiles/filedetails/?id=3416136317) works
+- ✅ [Progression: Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=3270214529) works
+- ✅ [Progression: Worlds](https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993) works
+- ✅ [ReplaceLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3417393194) works
+- ✅ [Resource Delivery Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3696859196) works
+- ✅ [Triumphant Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3647618250) works
+- ✅ [Vanilla Expanded: Hero Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572) works
+- ✅ [Worldbuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833) works
 
 </details>
 
@@ -403,7 +359,7 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 226 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 224 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -433,7 +389,6 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
 - [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
 - [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
 - [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
@@ -542,7 +497,6 @@ These 8 mods change some of the same parts of the game as this one. That is comm
 - [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219)
 - [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
 - [My Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=3849020284)

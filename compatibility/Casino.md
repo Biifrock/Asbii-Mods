@@ -19,6 +19,22 @@ RimWorld 1.7 · Mod version 1.0.1 · Last reviewed 26 December 2026 · [Steam Wo
 
 Works with or without the DLCs.
 
+## Tested by creator
+
+All of these mods were started and tested in the game together with this one.
+
+- ✅ **Cash Register (Continued), Gastronomy (Continued) and Hospitality (Continued) by Zaljerem work with this mod.**
+
+### Every mod, one by one
+
+<details><summary>Zaljerem: 3 mods that work</summary>
+
+- ✅ [Cash Register (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3509487668) works
+- ✅ [Gastronomy (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3509488152) works
+- ✅ [Hospitality (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3509486825) works
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |

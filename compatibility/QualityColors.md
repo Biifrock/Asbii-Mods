@@ -31,12 +31,13 @@ Works with or without the DLCs.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
+- ✅ **35 of the 105 mods by ferny work with this mod.** The others have not been confirmed yet.
 - ✅ **All 52 mods by Neronix17 work with this mod.**
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
-- ✅ **1 of the 9 mods by Jaxe work with this mod.** The others have not been confirmed yet.
+- ✅ **RimHUD by Jaxe works with this mod.**
 
 ### Every mod, one by one
 
@@ -162,6 +163,46 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354) works
 - ✅ [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517) works
 - ✅ [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552) works
+
+</details>
+
+<details><summary>ferny: 35 mods that work</summary>
+
+- ✅ [Ambiguous Anomaly](https://steamcommunity.com/sharedfiles/filedetails/?id=3266425876) works
+- ✅ [Art-Accurate/Doubled Gene Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3133680465) works
+- ✅ [Basic Dropdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=3455529827) works
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
+- ✅ [Bradson's Main Button Icons (Forked + Expanded)](https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201) works
+- ✅ [Corpse Description Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3639910228) works
+- ✅ [Impassable Containment Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=3222738861) works
+- ✅ [Instant Caravan](https://steamcommunity.com/sharedfiles/filedetails/?id=3165744287) works
+- ✅ [Loading Screen Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=3567860027) works
+- ✅ [More Orders](https://steamcommunity.com/sharedfiles/filedetails/?id=3462617228) works
+- ✅ [More Prop Categories](https://steamcommunity.com/sharedfiles/filedetails/?id=3167021055) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
+- ✅ [Name Your Entities](https://steamcommunity.com/sharedfiles/filedetails/?id=3229905841) works
+- ✅ [Nerfed Fecal Sludge](https://steamcommunity.com/sharedfiles/filedetails/?id=3133620553) works
+- ✅ [No Modlist on Loading](https://steamcommunity.com/sharedfiles/filedetails/?id=3618480405) works
+- ✅ [Perspective Shift](https://steamcommunity.com/sharedfiles/filedetails/?id=3686618980) works
+- ✅ [Progression: Agriculture](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359) works
+- ✅ [Progression: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3301868772) works
+- ✅ [Progression: Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=3239506998) works
+- ✅ [Progression: Gravship](https://steamcommunity.com/sharedfiles/filedetails/?id=3522893553) works
+- ✅ [Progression: Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=3265298940) works
+- ✅ [Progression: Kitchen](https://steamcommunity.com/sharedfiles/filedetails/?id=3424640315) works
+- ✅ [Progression: Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3453408412) works
+- ✅ [Progression: Scenarios](https://steamcommunity.com/sharedfiles/filedetails/?id=3378384387) works
+- ✅ [Progression: Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3292746186) works
+- ✅ [Progression: Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3361425712) works
+- ✅ [Progression: Temperature](https://steamcommunity.com/sharedfiles/filedetails/?id=3253283971) works
+- ✅ [Progression: Verticality](https://steamcommunity.com/sharedfiles/filedetails/?id=3416136317) works
+- ✅ [Progression: Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=3270214529) works
+- ✅ [Progression: Worlds](https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993) works
+- ✅ [ReplaceLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3417393194) works
+- ✅ [Resource Delivery Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3696859196) works
+- ✅ [Triumphant Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3647618250) works
+- ✅ [Vanilla Expanded: Hero Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572) works
+- ✅ [Worldbuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833) works
 
 </details>
 
@@ -360,17 +401,9 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Jaxe: 1 mods that work</summary>
+<details><summary>Jaxe: 1 mod that works</summary>
 
 - ✅ [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) works
-- ⬜ [BoomMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1504182014): not confirmed yet
-- ⬜ [Collapser](https://steamcommunity.com/sharedfiles/filedetails/?id=1499847220): not confirmed yet
-- ⬜ [Filter Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=2812197851): not confirmed yet
-- ⬜ [Hive Protection](https://steamcommunity.com/sharedfiles/filedetails/?id=3536627722): not confirmed yet
-- ⬜ [Interaction Bubbles](https://steamcommunity.com/sharedfiles/filedetails/?id=1516158345): not confirmed yet
-- ⬜ [More Random Seeds](https://steamcommunity.com/sharedfiles/filedetails/?id=1501463043): not confirmed yet
-- ⬜ [Smart Minify](https://steamcommunity.com/sharedfiles/filedetails/?id=2815301242): not confirmed yet
-- ⬜ [Toggle Harvest](https://steamcommunity.com/sharedfiles/filedetails/?id=1499848654): not confirmed yet
 
 </details>
 
@@ -414,7 +447,7 @@ These 14 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 221 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 219 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -443,7 +476,6 @@ These 14 mods change some of the same parts of the game as this one. That is com
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
 - [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
 - [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
 - [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
@@ -549,7 +581,6 @@ These 14 mods change some of the same parts of the game as this one. That is com
 - [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
 - [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)
 - [My Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=3849020284)

@@ -32,8 +32,8 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **70 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
-- ✅ **1 of the 8 mods by Epicguru work with this mod.** The others have not been confirmed yet.
-- ✅ **1 of the 7 mods by jungooji work with this mod.** The others have not been confirmed yet.
+- ✅ **What's That Mod by Epicguru works with this mod.**
+- ✅ **Better ModMismatch Window by jungooji works with this mod.**
 
 ### Every mod, one by one
 
@@ -196,28 +196,15 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Epicguru: 1 mods that work</summary>
+<details><summary>Epicguru: 1 mod that works</summary>
 
 - ✅ [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182) works
-- ⬜ [Antimatter Annihilation](https://steamcommunity.com/sharedfiles/filedetails/?id=2113692574): not confirmed yet
-- ⬜ [Better Transhumanists](https://steamcommunity.com/sharedfiles/filedetails/?id=2269379503): not confirmed yet
-- ⬜ [Disco!](https://steamcommunity.com/sharedfiles/filedetails/?id=2436747646): not confirmed yet
-- ⬜ [In-game wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2113685739): not confirmed yet
-- ⬜ [Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802): not confirmed yet
-- ⬜ [Power Poles](https://steamcommunity.com/sharedfiles/filedetails/?id=2507086460): not confirmed yet
-- ⬜ [RimForge](https://steamcommunity.com/sharedfiles/filedetails/?id=2505778174): not confirmed yet
 
 </details>
 
-<details><summary>jungooji: 1 mods that work</summary>
+<details><summary>jungooji: 1 mod that works</summary>
 
 - ✅ [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972) works
-- ⬜ [Bring Your Own Font](https://steamcommunity.com/sharedfiles/filedetails/?id=3819446812): not confirmed yet
-- ⬜ [Do Not Go There! - forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3859496354): not confirmed yet
-- ⬜ [Gear Up And Go (fork)](https://steamcommunity.com/sharedfiles/filedetails/?id=3530234134): not confirmed yet
-- ⬜ [Micro Designations - forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3840001198): not confirmed yet
-- ⬜ [What Is My Purpose (Fork)](https://steamcommunity.com/sharedfiles/filedetails/?id=3530209629): not confirmed yet
-- ⬜ [Workbench Connect](https://steamcommunity.com/sharedfiles/filedetails/?id=3524727262): not confirmed yet
 
 </details>
 

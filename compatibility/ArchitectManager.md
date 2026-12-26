@@ -48,6 +48,7 @@ Works with or without the DLCs.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
+- ✅ **Better Architect Menu by ferny works with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
@@ -177,6 +178,12 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Vanilla Weapons Expanded - Non-Lethal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918354) works
 - ✅ [Vanilla Weapons Expanded - Quickdraw](https://steamcommunity.com/sharedfiles/filedetails/?id=1906780517) works
 - ✅ [Vanilla Weapons Expanded - Tribal](https://steamcommunity.com/sharedfiles/filedetails/?id=2454918552) works
+
+</details>
+
+<details><summary>ferny: 1 mod that works</summary>
+
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
 
 </details>
 

@@ -32,30 +32,20 @@ Works with or without the DLCs.
 
 All of these mods were started and tested in the game together with this one.
 
-- ✅ **1 of the 8 mods by Epicguru work with this mod.** The others have not been confirmed yet.
-- ✅ **1 of the 4 mods by IssacZhuang work with this mod.** The others have not been confirmed yet.
+- ✅ **Melee Animation by Epicguru works with this mod.**
+- ✅ **Muzzle Flash by IssacZhuang works with this mod.**
 
 ### Every mod, one by one
 
-<details><summary>Epicguru: 1 mods that work</summary>
+<details><summary>Epicguru: 1 mod that works</summary>
 
 - ✅ [Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802) works
-- ⬜ [Antimatter Annihilation](https://steamcommunity.com/sharedfiles/filedetails/?id=2113692574): not confirmed yet
-- ⬜ [Better Transhumanists](https://steamcommunity.com/sharedfiles/filedetails/?id=2269379503): not confirmed yet
-- ⬜ [Disco!](https://steamcommunity.com/sharedfiles/filedetails/?id=2436747646): not confirmed yet
-- ⬜ [In-game wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2113685739): not confirmed yet
-- ⬜ [Power Poles](https://steamcommunity.com/sharedfiles/filedetails/?id=2507086460): not confirmed yet
-- ⬜ [RimForge](https://steamcommunity.com/sharedfiles/filedetails/?id=2505778174): not confirmed yet
-- ⬜ [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182): not confirmed yet
 
 </details>
 
-<details><summary>IssacZhuang: 1 mods that work</summary>
+<details><summary>IssacZhuang: 1 mod that works</summary>
 
 - ✅ [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219) works
-- ⬜ [Bill Doors' CE Range Shrinker](https://steamcommunity.com/sharedfiles/filedetails/?id=3307902708): not confirmed yet
-- ⬜ [PLA-Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2439966011): not confirmed yet
-- ⬜ [Show mechanoid weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2880100021): not confirmed yet
 
 </details>
 

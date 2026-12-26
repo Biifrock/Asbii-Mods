@@ -31,7 +31,7 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **105 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
-- ✅ **1 of the 14 mods by Dubwise work with this mod.** The others have not been confirmed yet.
+- ✅ **Dubs Performance Analyzer by Dubwise works with this mod.**
 
 ### Every mod, one by one
 
@@ -194,22 +194,9 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Dubwise: 1 mods that work</summary>
+<details><summary>Dubwise: 1 mod that works</summary>
 
 - ✅ [Dubs Performance Analyzer](https://steamcommunity.com/sharedfiles/filedetails/?id=2038874626) works
-- ⬜ [Dub's Paint Shop](https://steamcommunity.com/sharedfiles/filedetails/?id=1579516669): not confirmed yet
-- ⬜ [Dubs Apparel Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2296697286): not confirmed yet
-- ⬜ [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): not confirmed yet
-- ⬜ [Dubs Bad Hygiene - Thirst](https://steamcommunity.com/sharedfiles/filedetails/?id=2582878800): not confirmed yet
-- ⬜ [Dubs Bad Hygiene Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=2570319432): not confirmed yet
-- ⬜ [Dubs Break Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1722398508): not confirmed yet
-- ⬜ [Dubs Central Heating](https://steamcommunity.com/sharedfiles/filedetails/?id=2619214952): not confirmed yet
-- ⬜ [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594): not confirmed yet
-- ⬜ [Dubs Mint Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=1662119905): not confirmed yet
-- ⬜ [Dubs Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): not confirmed yet
-- ⬜ [Dubs Rimkit](https://steamcommunity.com/sharedfiles/filedetails/?id=832333531): not confirmed yet
-- ⬜ [Dubs Skylights](https://steamcommunity.com/sharedfiles/filedetails/?id=833899765): not confirmed yet
-- ⬜ [Rimefeller](https://steamcommunity.com/sharedfiles/filedetails/?id=1321849735): not confirmed yet
 
 </details>
 

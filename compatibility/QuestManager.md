@@ -31,6 +31,7 @@ Works with or without the DLCs.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **105 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
+- ✅ **70 of the 105 mods by ferny work with this mod.** The others have not been confirmed yet.
 - ✅ **All 52 mods by Neronix17 work with this mod.**
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
@@ -161,6 +162,116 @@ All of these mods were started and tested in the game together with this one.
 - ⬜ [Vanilla Quests Expanded - Drone Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=3733951755): not confirmed yet
 - ⬜ [Vanilla Races Expanded - Starjack](https://steamcommunity.com/sharedfiles/filedetails/?id=3531912428): not confirmed yet
 - ⬜ [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231): not confirmed yet
+
+</details>
+
+<details><summary>ferny: 70 mods that work</summary>
+
+- ✅ [Alfred Ancient - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3579763743) works
+- ✅ [Alien Biome Remover](https://steamcommunity.com/sharedfiles/filedetails/?id=3628698653) works
+- ✅ [Always Start in Daytime](https://steamcommunity.com/sharedfiles/filedetails/?id=3323971974) works
+- ✅ [Ambiguous Anomaly](https://steamcommunity.com/sharedfiles/filedetails/?id=3266425876) works
+- ✅ [Art-Accurate/Doubled Gene Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=3133680465) works
+- ✅ [Basic Dropdowns](https://steamcommunity.com/sharedfiles/filedetails/?id=3455529827) works
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
+- ✅ [Bradson's Main Button Icons (Forked + Expanded)](https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201) works
+- ✅ [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781) works
+- ✅ [Character Development](https://steamcommunity.com/sharedfiles/filedetails/?id=3770112044) works
+- ✅ [Colored Categories (DEVELOPMENT CEASED)](https://steamcommunity.com/sharedfiles/filedetails/?id=3323569935) works
+- ✅ [Consistent Text](https://steamcommunity.com/sharedfiles/filedetails/?id=3578462306) works
+- ✅ [Consistent Textures](https://steamcommunity.com/sharedfiles/filedetails/?id=3586064345) works
+- ✅ [Copy Mod-ID to Clipboard](https://steamcommunity.com/sharedfiles/filedetails/?id=3378714569) works
+- ✅ [Corpse Description Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3639910228) works
+- ✅ [Development Keybinds](https://steamcommunity.com/sharedfiles/filedetails/?id=3620311179) works
+- ✅ [Discoveries](https://steamcommunity.com/sharedfiles/filedetails/?id=3655992052) works
+- ✅ [Ferny Frantic - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3366158950) works
+- ✅ [Ferny's Mod Configs](https://steamcommunity.com/sharedfiles/filedetails/?id=3256902751) works
+- ✅ [Floor Pipette Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=3706877822) works
+- ✅ [Footsteps](https://steamcommunity.com/sharedfiles/filedetails/?id=3728675951) works
+- ✅ [Fuck Embrasures](https://steamcommunity.com/sharedfiles/filedetails/?id=3294810484) works
+- ✅ [Fuck Learning Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3608746864) works
+- ✅ [Generally More Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3613068789) works
+- ✅ [Immersive Opening](https://steamcommunity.com/sharedfiles/filedetails/?id=3698099797) works
+- ✅ [Impassable Containment Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=3222738861) works
+- ✅ [Instant Caravan](https://steamcommunity.com/sharedfiles/filedetails/?id=3165744287) works
+- ✅ [Load in Background](https://steamcommunity.com/sharedfiles/filedetails/?id=3696524379) works
+- ✅ [Loading Screen Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=3567860027) works
+- ✅ [More Orders](https://steamcommunity.com/sharedfiles/filedetails/?id=3462617228) works
+- ✅ [More Prop Categories](https://steamcommunity.com/sharedfiles/filedetails/?id=3167021055) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
+- ✅ [Name Your Entities](https://steamcommunity.com/sharedfiles/filedetails/?id=3229905841) works
+- ✅ [Nerfed Fecal Sludge](https://steamcommunity.com/sharedfiles/filedetails/?id=3133620553) works
+- ✅ [No Factory Floor Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=3687039048) works
+- ✅ [No Modlist on Loading](https://steamcommunity.com/sharedfiles/filedetails/?id=3618480405) works
+- ✅ [Node Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3729878405) works
+- ✅ [Pacing Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246) works
+- ✅ [Perspective Shift](https://steamcommunity.com/sharedfiles/filedetails/?id=3686618980) works
+- ✅ [Popup Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3654537815) works
+- ✅ [Progression: Agriculture](https://steamcommunity.com/sharedfiles/filedetails/?id=3418017359) works
+- ✅ [Progression: Attire](https://steamcommunity.com/sharedfiles/filedetails/?id=3634874325) works
+- ✅ [Progression: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3301868772) works
+- ✅ [Progression: Factories](https://steamcommunity.com/sharedfiles/filedetails/?id=3690565613) works
+- ✅ [Progression: Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=3239506998) works
+- ✅ [Progression: Gravship](https://steamcommunity.com/sharedfiles/filedetails/?id=3522893553) works
+- ✅ [Progression: Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=3265298940) works
+- ✅ [Progression: Kitchen](https://steamcommunity.com/sharedfiles/filedetails/?id=3424640315) works
+- ✅ [Progression: Production](https://steamcommunity.com/sharedfiles/filedetails/?id=3453408412) works
+- ✅ [Progression: Robotics](https://steamcommunity.com/sharedfiles/filedetails/?id=3736402055) works
+- ✅ [Progression: Scenarios](https://steamcommunity.com/sharedfiles/filedetails/?id=3378384387) works
+- ✅ [Progression: Soundtrack](https://steamcommunity.com/sharedfiles/filedetails/?id=3620726714) works
+- ✅ [Progression: Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3292746186) works
+- ✅ [Progression: Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3361425712) works
+- ✅ [Progression: Temperature](https://steamcommunity.com/sharedfiles/filedetails/?id=3253283971) works
+- ✅ [Progression: Therapy](https://steamcommunity.com/sharedfiles/filedetails/?id=3753615736) works
+- ✅ [Progression: Verticality](https://steamcommunity.com/sharedfiles/filedetails/?id=3416136317) works
+- ✅ [Progression: Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=3270214529) works
+- ✅ [Progression: Worlds](https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993) works
+- ✅ [ReplaceLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3417393194) works
+- ✅ [Resource Delivery Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3696859196) works
+- ✅ [Restrict Undrawn Apparel](https://steamcommunity.com/sharedfiles/filedetails/?id=3629753146) works
+- ✅ [Storage Stats in Description](https://steamcommunity.com/sharedfiles/filedetails/?id=3740185419) works
+- ✅ [Style Merging](https://steamcommunity.com/sharedfiles/filedetails/?id=3673644556) works
+- ✅ [Temporary Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=3424105991) works
+- ✅ [Theming for Progression Modpack](https://steamcommunity.com/sharedfiles/filedetails/?id=3493025708) works
+- ✅ [Triumphant Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3647618250) works
+- ✅ [User Media Props](https://steamcommunity.com/sharedfiles/filedetails/?id=3359330248) works
+- ✅ [Vanilla Expanded: Hero Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572) works
+- ✅ [Worldbuilder](https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833) works
+- ⬜ [Additional Hero Backgrounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3692484664): not confirmed yet
+- ⬜ [Always Position Gravship on Landing](https://steamcommunity.com/sharedfiles/filedetails/?id=3738322550): not confirmed yet
+- ⬜ [Back For Vengeance](https://steamcommunity.com/sharedfiles/filedetails/?id=3761967749): not confirmed yet
+- ⬜ [Chester Choose - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3761449697): not confirmed yet
+- ⬜ [Dannie Double - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3764123359): not confirmed yet
+- ⬜ [Decor into Props](https://steamcommunity.com/sharedfiles/filedetails/?id=3771248988): not confirmed yet
+- ⬜ [Decor into Styles](https://steamcommunity.com/sharedfiles/filedetails/?id=3771249138): not confirmed yet
+- ⬜ [Features Gap Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3753339482): not confirmed yet
+- ⬜ [Free UI Scaling](https://steamcommunity.com/sharedfiles/filedetails/?id=3756809055): not confirmed yet
+- ⬜ [Genetics! Mushkin](https://steamcommunity.com/sharedfiles/filedetails/?id=3694372857): not confirmed yet
+- ⬜ [Load Them Last](https://steamcommunity.com/sharedfiles/filedetails/?id=3714307386): not confirmed yet
+- ⬜ [Localizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3794747458): not confirmed yet
+- ⬜ [Mojave Mask - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3781130446): not confirmed yet
+- ⬜ [No Mouths - Vanilla Facial Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3269261392): not confirmed yet
+- ⬜ [No Psycast Tabs](https://steamcommunity.com/sharedfiles/filedetails/?id=3133977375): not confirmed yet
+- ⬜ [Peto Progression - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3791277458): not confirmed yet
+- ⬜ [Progression: Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=3798845290): not confirmed yet
+- ⬜ [Progression: Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3798837810): not confirmed yet
+- ⬜ [Progression: Bionics](https://steamcommunity.com/sharedfiles/filedetails/?id=3819707781): not confirmed yet
+- ⬜ [Progression: Drugs](https://steamcommunity.com/sharedfiles/filedetails/?id=3763005969): not confirmed yet
+- ⬜ [Progression: Furniture](https://steamcommunity.com/sharedfiles/filedetails/?id=3771246586): not confirmed yet
+- ⬜ [Progression: Hives](https://steamcommunity.com/sharedfiles/filedetails/?id=3783411735): not confirmed yet
+- ⬜ [Progression: Power](https://steamcommunity.com/sharedfiles/filedetails/?id=3841675689): not confirmed yet
+- ⬜ [Progression: Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3841677765): not confirmed yet
+- ⬜ [Progression: Waste](https://steamcommunity.com/sharedfiles/filedetails/?id=3841676471): not confirmed yet
+- ⬜ [Progression: Water](https://steamcommunity.com/sharedfiles/filedetails/?id=3841674396): not confirmed yet
+- ⬜ [Remove Bad Hygiene Wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=3725157711): not confirmed yet
+- ⬜ [Remove Colonies Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3745014294): not confirmed yet
+- ⬜ [Rimbody Vanilla-Style Integration Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3734917610): not confirmed yet
+- ⬜ [Romina Ready - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3736785369): not confirmed yet
+- ⬜ [Sourcing Only in Dev Mode](https://steamcommunity.com/sharedfiles/filedetails/?id=3724631442): not confirmed yet
+- ⬜ [Surveillance Shift](https://steamcommunity.com/sharedfiles/filedetails/?id=3819508584): not confirmed yet
+- ⬜ [Text Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=3773691016): not confirmed yet
+- ⬜ [Trauma and Integrity](https://steamcommunity.com/sharedfiles/filedetails/?id=3760716715): not confirmed yet
+- ⬜ [Victor Veto - Progression Storytellers](https://steamcommunity.com/sharedfiles/filedetails/?id=3745138223): not confirmed yet
 
 </details>
 
@@ -374,7 +485,7 @@ All of these mods were started and tested in the game together with this one.
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 233 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 230 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -404,7 +515,6 @@ All of these mods were started and tested in the game together with this one.
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
 - [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
 - [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
 - [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
@@ -412,7 +522,6 @@ All of these mods were started and tested in the game together with this one.
 - [Body Soft Physics](https://steamcommunity.com/sharedfiles/filedetails/?id=3850963449)
 - [Camera+](https://steamcommunity.com/sharedfiles/filedetails/?id=867467808)
 - [Camping Tent](https://steamcommunity.com/sharedfiles/filedetails/?id=2407128339)
-- [Capture Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3787736781)
 - [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848)
 - [ChezhouLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3595247479)
 - [Choose Where To Land](https://steamcommunity.com/sharedfiles/filedetails/?id=3537970831)
@@ -514,7 +623,6 @@ All of these mods were started and tested in the game together with this one.
 - [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219)
 - [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
 - [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)
