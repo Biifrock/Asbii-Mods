@@ -2,7 +2,7 @@
 
 # Asbii Health Manager: Compatibility
 
-RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3858593711)
+RimWorld 1.7 · Mod version 1.5.2 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3858593711)
 
 | Status | Meaning |
 |---|---|
@@ -20,7 +20,7 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 26 December 2026 · [Steam Wo
 | Mod | Status | Notes |
 |---|---|---|
 | [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) | ✅ Tested | Started and tested together in the game. |
-| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) | 🟡 Partial | Tested: no errors, but Smart Medicine picks the medicine itself, so the medicine rules of this mod have no effect. The rest passed its tests. |
+| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) | ✅ Tested | Tested together in the game, from version 1.5.2. With the medicine rules of this mod on, those rules decide. With them off, Smart Medicine decides. |
 | [Expanded Prosthetics and Organ Engineering - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302) | ✅ Tested | Started and tested together in the game. |
 | [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192) | ✅ Tested | Started and tested together in the game. |
 
@@ -44,6 +44,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 29 mods by Meme Goddess work with this mod.** The others have not been confirmed yet.
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
 - ✅ **1 of the 8 mods by Andromeda work with this mod.** The others have not been confirmed yet.
@@ -269,6 +270,40 @@ All of these mods were started and tested in the game together with this one.
 - ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
 - ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
 - ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
+<details><summary>Meme Goddess: 1 mods that work</summary>
+
+- ✅ [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) works
+- ⬜ [Advanced Cultivation - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3623069749): not confirmed yet
+- ⬜ [Auto-close Letters](https://steamcommunity.com/sharedfiles/filedetails/?id=3006296277): not confirmed yet
+- ⬜ [Blood loss isn't deadly](https://steamcommunity.com/sharedfiles/filedetails/?id=3008534396): not confirmed yet
+- ⬜ [Build From Inventory - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534185281): not confirmed yet
+- ⬜ [Crazy Cat Lady - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3736132171): not confirmed yet
+- ⬜ [Ctrl F - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529520961): not confirmed yet
+- ⬜ [Custom Alerts - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3537847307): not confirmed yet
+- ⬜ [Dual Wield - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3630049419): not confirmed yet
+- ⬜ [Everybody Gets One - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3530806680): not confirmed yet
+- ⬜ [Find / Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3736861965): not confirmed yet
+- ⬜ [Giddy-Up 2 - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3674332861): not confirmed yet
+- ⬜ [Meals On Wheels - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3538082807): not confirmed yet
+- ⬜ [Medical Tab - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3658588582): not confirmed yet
+- ⬜ [Pick Up And Haul - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433): not confirmed yet
+- ⬜ [Prisoners Are Not Swines - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3625886335): not confirmed yet
+- ⬜ [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009): not confirmed yet
+- ⬜ [RunAndGun - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3562365100): not confirmed yet
+- ⬜ [Search and Destroy (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3232242247): not confirmed yet
+- ⬜ [Stockpile Ranking - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3549739420): not confirmed yet
+- ⬜ [TD Enhancement Pack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162): not confirmed yet
+- ⬜ [TD Find Lib - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529443295): not confirmed yet
+- ⬜ [TDS Bug Fixes - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3529433984): not confirmed yet
+- ⬜ [Thick Armor - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3531630021): not confirmed yet
+- ⬜ [Toggleable Deep Resource Map](https://steamcommunity.com/sharedfiles/filedetails/?id=3007992575): not confirmed yet
+- ⬜ [Use Bedrolls - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3534169351): not confirmed yet
+- ⬜ [What the Hack - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848942192): not confirmed yet
+- ⬜ [What the Hack A Little Expansion - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848957993): not confirmed yet
+- ⬜ [What the Hack Expanded - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3848962453): not confirmed yet
 
 </details>
 
