@@ -38,12 +38,14 @@ RimWorld 1.7 · Mod version 1.4.0 · Last reviewed 26 December 2026 · [Steam Wo
 
 Works with or without the DLCs.
 
-## Works with every mod by these creators
+## Tested by creator
 
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 3 mods by ViralReaction work with this mod.** The others have not been confirmed yet.
 
 ### Furniture and building mods by these creators
 
@@ -63,6 +65,11 @@ All of these mods were started and tested in the game together with this one.
 | [Outer Rim - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2919553599) | Neronix17 | ✅ Works |
 | [Outland - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2897435739) | Neronix17 | ✅ Works |
 | [Outland - More Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=2873199953) | Neronix17 | ✅ Works |
+| [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) | seobongzu | ✅ Works |
+| [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) | seobongzu | ✅ Works |
+| [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) | seobongzu | ✅ Works |
+| [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) | seobongzu | ✅ Works |
+| [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) | seobongzu | ✅ Works |
 
 ### Every mod, one by one
 
@@ -245,6 +252,53 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Won Hair Men Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223302) works
 - ✅ [Won Hair Women Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223639) works
 - ✅ [Xeva's Rimhair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223992) works
+
+</details>
+
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
+<details><summary>ViralReaction: 1 mods that work</summary>
+
+- ✅ [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) works
+- ⬜ [Dark Ages : Beasts and Monsters](https://steamcommunity.com/sharedfiles/filedetails/?id=3472275628): not confirmed yet
+- ⬜ [Missile Girl - Performance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623): not confirmed yet
 
 </details>
 

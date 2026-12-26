@@ -31,6 +31,8 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **35 of the 52 mods by Neronix17 work with this mod.** The others have not been confirmed yet.
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 12 mods by avil work with this mod.** The others have not been confirmed yet.
 
 ### Every mod, one by one
 
@@ -213,6 +215,62 @@ All of these mods were started and tested in the game together with this one.
 - ⬜ [Rim-Effect Renegade: N7](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371554): not confirmed yet
 - ⬜ [Subpersona Shells](https://steamcommunity.com/sharedfiles/filedetails/?id=2771583816): not confirmed yet
 - ⬜ [Xeva's Rimhair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223992): not confirmed yet
+
+</details>
+
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
+<details><summary>avil: 1 mods that work</summary>
+
+- ✅ [Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193) works
+- ⬜ [Animal Controls](https://steamcommunity.com/sharedfiles/filedetails/?id=2426119067): not confirmed yet
+- ⬜ [Grazing Lands](https://steamcommunity.com/sharedfiles/filedetails/?id=1770268130): not confirmed yet
+- ⬜ [Lingering Weather](https://steamcommunity.com/sharedfiles/filedetails/?id=3226838222): not confirmed yet
+- ⬜ [Micro Designations](https://steamcommunity.com/sharedfiles/filedetails/?id=1877972690): not confirmed yet
+- ⬜ [Non uno Pinata (don't drop items)](https://steamcommunity.com/sharedfiles/filedetails/?id=1778821244): not confirmed yet
+- ⬜ [Packed Meat](https://steamcommunity.com/sharedfiles/filedetails/?id=1561768672): not confirmed yet
+- ⬜ [Research Whatever](https://steamcommunity.com/sharedfiles/filedetails/?id=2552092060): not confirmed yet
+- ⬜ [RPG Style Inventory Revamped](https://steamcommunity.com/sharedfiles/filedetails/?id=2478833213): not confirmed yet
+- ⬜ [Save On Incident](https://steamcommunity.com/sharedfiles/filedetails/?id=2122908176): not confirmed yet
+- ⬜ [Self Dyeing](https://steamcommunity.com/sharedfiles/filedetails/?id=2562859859): not confirmed yet
+- ⬜ [Surgery Context Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=3853798755): not confirmed yet
 
 </details>
 

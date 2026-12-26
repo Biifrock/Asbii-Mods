@@ -38,7 +38,10 @@ Works with or without the DLCs.
 
 All of these mods were started and tested in the game together with this one.
 
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **1 of the 27 mods by breadmo work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 8 mods by Epicguru work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 4 mods by IssacZhuang work with this mod.** The others have not been confirmed yet.
 
 ### Weapon mods by these creators
 
@@ -47,6 +50,45 @@ All of these mods were started and tested in the game together with this one.
 | [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | breadmo | ✅ Works |
 
 ### Every mod, one by one
+
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
 
 <details><summary>breadmo: 1 mods that work</summary>
 
@@ -77,6 +119,28 @@ All of these mods were started and tested in the game together with this one.
 - ⬜ [VNPE RP Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3534603208): not confirmed yet
 - ⬜ [Void Extractor虚空提取器](https://steamcommunity.com/sharedfiles/filedetails/?id=3555744865): not confirmed yet
 - ⬜ [灵能扩展:机械师战术协议 (Mechanitor Tactical Protocol)](https://steamcommunity.com/sharedfiles/filedetails/?id=3786067817): not confirmed yet
+
+</details>
+
+<details><summary>Epicguru: 1 mods that work</summary>
+
+- ✅ [Melee Animation](https://steamcommunity.com/sharedfiles/filedetails/?id=2944488802) works
+- ⬜ [Antimatter Annihilation](https://steamcommunity.com/sharedfiles/filedetails/?id=2113692574): not confirmed yet
+- ⬜ [Better Transhumanists](https://steamcommunity.com/sharedfiles/filedetails/?id=2269379503): not confirmed yet
+- ⬜ [Disco!](https://steamcommunity.com/sharedfiles/filedetails/?id=2436747646): not confirmed yet
+- ⬜ [In-game wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2113685739): not confirmed yet
+- ⬜ [Power Poles](https://steamcommunity.com/sharedfiles/filedetails/?id=2507086460): not confirmed yet
+- ⬜ [RimForge](https://steamcommunity.com/sharedfiles/filedetails/?id=2505778174): not confirmed yet
+- ⬜ [What's That Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182): not confirmed yet
+
+</details>
+
+<details><summary>IssacZhuang: 1 mods that work</summary>
+
+- ✅ [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219) works
+- ⬜ [Bill Doors' CE Range Shrinker](https://steamcommunity.com/sharedfiles/filedetails/?id=3307902708): not confirmed yet
+- ⬜ [PLA-Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2439966011): not confirmed yet
+- ⬜ [Show mechanoid weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2880100021): not confirmed yet
 
 </details>
 

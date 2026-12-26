@@ -42,8 +42,10 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **87 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **35 of the 52 mods by Neronix17 work with this mod.** The others have not been confirmed yet.
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **1 of the 28 mods by Sarg Bjornson work with this mod.** The others have not been confirmed yet.
-- ✅ **3 mods by other creators work with this mod.**
+- ✅ **4 of the 25 mods by Sentinel work with this mod.** The others have not been confirmed yet.
+- ✅ **1 mods by other creators work with this mod.**
 
 ### Psycast mods by these creators
 
@@ -237,6 +239,45 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
 <details><summary>Sarg Bjornson: 1 mods that work</summary>
 
 - ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
@@ -270,11 +311,39 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Other creators: 3 mods that work</summary>
+<details><summary>Sentinel: 4 mods that work</summary>
+
+- ✅ [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187) works
+- ✅ [VPE - Pyromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3785184597) works
+- ✅ [VPE - Sentinel Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120) works
+- ✅ [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178) works
+- ⬜ [VPE - Aeromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3548321284): not confirmed yet
+- ⬜ [VPE - Anima](https://steamcommunity.com/sharedfiles/filedetails/?id=3462136587): not confirmed yet
+- ⬜ [VPE - Arknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3484110633): not confirmed yet
+- ⬜ [VPE - Biohazard / Biosoother](https://steamcommunity.com/sharedfiles/filedetails/?id=3471042591): not confirmed yet
+- ⬜ [VPE - Blader](https://steamcommunity.com/sharedfiles/filedetails/?id=3556391825): not confirmed yet
+- ⬜ [VPE - Bugmancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3457332499): not confirmed yet
+- ⬜ [VPE - Fleshshaper](https://steamcommunity.com/sharedfiles/filedetails/?id=3466657119): not confirmed yet
+- ⬜ [VPE - Geomancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3551731617): not confirmed yet
+- ⬜ [VPE - Gravcaster](https://steamcommunity.com/sharedfiles/filedetails/?id=3526559471): not confirmed yet
+- ⬜ [VPE - Horaxian](https://steamcommunity.com/sharedfiles/filedetails/?id=3456508582): not confirmed yet
+- ⬜ [VPE - Hydromancer](https://steamcommunity.com/sharedfiles/filedetails/?id=3548321563): not confirmed yet
+- ⬜ [VPE - Luminis](https://steamcommunity.com/sharedfiles/filedetails/?id=3559834496): not confirmed yet
+- ⬜ [VPE - Mechanitor](https://steamcommunity.com/sharedfiles/filedetails/?id=3456931735): not confirmed yet
+- ⬜ [VPE - More Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=3703629570): not confirmed yet
+- ⬜ [VPE - Neurophage](https://steamcommunity.com/sharedfiles/filedetails/?id=3610344026): not confirmed yet
+- ⬜ [VPE - Originium](https://steamcommunity.com/sharedfiles/filedetails/?id=3544302589): not confirmed yet
+- ⬜ [VPE - Oripathy](https://steamcommunity.com/sharedfiles/filedetails/?id=3458944153): not confirmed yet
+- ⬜ [VPE - PhaseShift](https://steamcommunity.com/sharedfiles/filedetails/?id=3529964480): not confirmed yet
+- ⬜ [VPE - Ragnarok Online](https://steamcommunity.com/sharedfiles/filedetails/?id=3585317973): not confirmed yet
+- ⬜ [VPE - Veincaster](https://steamcommunity.com/sharedfiles/filedetails/?id=3677511885): not confirmed yet
+- ⬜ [VPE - Voidweaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3467913565): not confirmed yet
+
+</details>
+
+<details><summary>Other creators: 1 mods that work</summary>
 
 - ✅ [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758) works
-- ✅ [VPE - Deadlife](https://steamcommunity.com/sharedfiles/filedetails/?id=3471794187) works
-- ✅ [VPE - Umbra](https://steamcommunity.com/sharedfiles/filedetails/?id=3566637178) works
 
 </details>
 

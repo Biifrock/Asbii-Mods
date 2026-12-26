@@ -27,13 +27,16 @@ RimWorld 1.7 · Mod version 1.5.0 · Last reviewed 26 December 2026 · [Steam Wo
 
 Works with or without the DLCs.
 
-## Works with every mod by these creators
+## Tested by creator
 
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
+- ✅ **1 of the 9 mods by Jaxe work with this mod.** The others have not been confirmed yet.
+- ✅ **All 1 mods by CrashM work with this mod.**
 
 ### Every mod, one by one
 
@@ -219,6 +222,45 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
 <details><summary>Sarg Bjornson: 28 mods that work</summary>
 
 - ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
@@ -249,6 +291,26 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) works
 - ✅ [The Joris Experience](https://steamcommunity.com/sharedfiles/filedetails/?id=2469797693) works
 - ✅ [What's for sale?](https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064) works
+
+</details>
+
+<details><summary>Jaxe: 1 mods that work</summary>
+
+- ✅ [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) works
+- ⬜ [BoomMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1504182014): not confirmed yet
+- ⬜ [Collapser](https://steamcommunity.com/sharedfiles/filedetails/?id=1499847220): not confirmed yet
+- ⬜ [Filter Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=2812197851): not confirmed yet
+- ⬜ [Hive Protection](https://steamcommunity.com/sharedfiles/filedetails/?id=3536627722): not confirmed yet
+- ⬜ [Interaction Bubbles](https://steamcommunity.com/sharedfiles/filedetails/?id=1516158345): not confirmed yet
+- ⬜ [More Random Seeds](https://steamcommunity.com/sharedfiles/filedetails/?id=1501463043): not confirmed yet
+- ⬜ [Smart Minify](https://steamcommunity.com/sharedfiles/filedetails/?id=2815301242): not confirmed yet
+- ⬜ [Toggle Harvest](https://steamcommunity.com/sharedfiles/filedetails/?id=1499848654): not confirmed yet
+
+</details>
+
+<details><summary>CrashM: 1 mods that work</summary>
+
+- ✅ [CM Color Coded Mood Bar (1.1+)](https://steamcommunity.com/sharedfiles/filedetails/?id=2006605356) works
 
 </details>
 

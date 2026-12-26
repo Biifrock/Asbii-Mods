@@ -33,8 +33,10 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **All 120 mods by Oskar Potocki work with this mod.**
 - ✅ **All 52 mods by Neronix17 work with this mod.**
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **1 of the 29 mods by Meme Goddess work with this mod.** The others have not been confirmed yet.
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
+- ✅ **1 of the 18 mods by Merthykins work with this mod.** The others have not been confirmed yet.
 
 ### Every mod, one by one
 
@@ -220,6 +222,45 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
 <details><summary>Meme Goddess: 1 mods that work</summary>
 
 - ✅ [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) works
@@ -287,6 +328,29 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Merthykins: 1 mods that work</summary>
+
+- ✅ [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) works
+- ⬜ [Adjustable Dirt Chance](https://steamcommunity.com/sharedfiles/filedetails/?id=1147244948): not confirmed yet
+- ⬜ [Auto Light Switch](https://steamcommunity.com/sharedfiles/filedetails/?id=1335708049): not confirmed yet
+- ⬜ [Colony Monitor and MiniMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3820370521): not confirmed yet
+- ⬜ [Expanded Context Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1097746843): not confirmed yet
+- ⬜ [Expando Zone](https://steamcommunity.com/sharedfiles/filedetails/?id=1563074051): not confirmed yet
+- ⬜ [Flood Fill Shape](https://steamcommunity.com/sharedfiles/filedetails/?id=3534423645): not confirmed yet
+- ⬜ [Freeform Lines](https://steamcommunity.com/sharedfiles/filedetails/?id=3819995485): not confirmed yet
+- ⬜ [Grids](https://steamcommunity.com/sharedfiles/filedetails/?id=3819995093): not confirmed yet
+- ⬜ [Hexagon Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3538863086): not confirmed yet
+- ⬜ [Midpoint Circle Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533973266): not confirmed yet
+- ⬜ [Mouse Dolly Mapper](https://steamcommunity.com/sharedfiles/filedetails/?id=3534486779): not confirmed yet
+- ⬜ [Queue Commands Button](https://steamcommunity.com/sharedfiles/filedetails/?id=3543691734): not confirmed yet
+- ⬜ [Remove Tutorial Button](https://steamcommunity.com/sharedfiles/filedetails/?id=781505663): not confirmed yet
+- ⬜ [Sun Lamps Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533863758): not confirmed yet
+- ⬜ [Time-of-Day Switches](https://steamcommunity.com/sharedfiles/filedetails/?id=776114412): not confirmed yet
+- ⬜ [Trade Beacon Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3533891331): not confirmed yet
+- ⬜ [Zoom Buttons](https://steamcommunity.com/sharedfiles/filedetails/?id=3537410799): not confirmed yet
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |
@@ -295,14 +359,14 @@ All of these mods were started and tested in the game together with this one.
 | **Vanilla Psycasts Expanded and its add-ons** | 🟢 Expected to work | 31 mods, 31 with no conflicts |
 | **The Dead Man's Switch and Fortifications** | 🟢 Expected to work | 14 mods, 14 with no conflicts |
 | **Dubs mods** | 🟢 Expected to work, with exceptions below | 10 mods, 9 with no conflicts |
-| **[sbz] storage mods** | 🟢 Expected to work, with exceptions below | 10 mods, 9 with no conflicts |
+| **[sbz] storage mods** | 🟢 Expected to work | 10 mods, 10 with no conflicts |
 | **Alpha series** | 🟢 Expected to work | 8 mods, 8 with no conflicts |
 | **Andromeda's Nice tabs** | 🟢 Expected to work | 7 mods, 7 with no conflicts |
 | **Outland and Outer Rim** | 🟢 Expected to work | 4 mods, 4 with no conflicts |
 
 ## Check these
 
-These 6 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
+These 5 mods change some of the same parts of the game as this one. That is common between mods and none of them is known to be broken, but they have not been confirmed in the game. If something looks wrong, please report it.
 
 | Mod | Status | Notes |
 |---|---|---|
@@ -311,7 +375,6 @@ These 6 mods change some of the same parts of the game as this one. That is comm
 | [Dub's Paint Shop](https://steamcommunity.com/sharedfiles/filedetails/?id=1579516669) | 🟡 Partial | Both change the build and order tools. |
 | [Imperial Knights of the Rim](https://steamcommunity.com/sharedfiles/filedetails/?id=3844956726) | 🟡 Partial | Both change the placing tool. |
 | [Raven Race - Embers in Shadow](https://steamcommunity.com/sharedfiles/filedetails/?id=3781005562) | 🟡 Partial | Both change how some buildings are drawn. |
-| [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) | 🟡 Partial | Both change how some buildings are drawn. |
 
 ## Other reviewed mods
 

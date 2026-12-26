@@ -50,7 +50,11 @@ All of these mods were started and tested in the game together with this one.
 
 - ✅ **85 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **All 52 mods by Neronix17 work with this mod.**
+- ✅ **28 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
+- ✅ **1 of the 10 mods by VOID work with this mod.** The others have not been confirmed yet.
+- ✅ **1 of the 9 mods by Jaxe work with this mod.** The others have not been confirmed yet.
+- ✅ **2 of the 8 mods by Andromeda work with this mod.** The others have not been confirmed yet.
 
 ### Every mod, one by one
 
@@ -236,6 +240,45 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>seobongzu: 28 mods that work</summary>
+
+- ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
+- ✅ [(sbz) Bookcase](https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104) works
+- ✅ [(sbz) Cryogenic Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449) works
+- ✅ [(sbz) Doors Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2640795031) works
+- ✅ [(sbz) Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) works
+- ✅ [(sbz) EPOE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883) works
+- ✅ [(sbz) Fridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784) works
+- ✅ [(sbz) Gravship Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298) works
+- ✅ [(sbz) Mechanoid Bench](https://steamcommunity.com/sharedfiles/filedetails/?id=3816301826) works
+- ✅ [(sbz) Mini Band Node](https://steamcommunity.com/sharedfiles/filedetails/?id=3646711814) works
+- ✅ [(sbz) Mini Mech Booster](https://steamcommunity.com/sharedfiles/filedetails/?id=3547537902) works
+- ✅ [(sbz) Mini Mech Rechargers](https://steamcommunity.com/sharedfiles/filedetails/?id=3554922769) works
+- ✅ [(sbz) Mini Wastepack Atomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3668590852) works
+- ✅ [(sbz) Misc. Robots Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638336416) works
+- ✅ [(sbz) Misc. Training Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2727678248) works
+- ✅ [(sbz) Neat Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474) works
+- ✅ [(sbz) QualityBuilder Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2638388641) works
+- ✅ [(sbz) Repair Workbench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2615214273) works
+- ✅ [(sbz) Retexture Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2848805038) works
+- ✅ [(sbz) Rimsenal Bench Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2668988577) works
+- ✅ [(sbz) Simple Eye](https://steamcommunity.com/sharedfiles/filedetails/?id=2557977262) works
+- ✅ [(sbz) SRTS Expanded Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2345408737) works
+- ✅ [(sbz) SRTS Genesis Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2514550466) works
+- ✅ [(sbz) Storage: Vanilla Stacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3691317229) works
+- ✅ [(sbz) Vanilla Stuff Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3423230398) works
+- ✅ [(sbz) What the hack?! Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2600860593) works
+- ✅ [(sbz) Workbench Shelf](https://steamcommunity.com/sharedfiles/filedetails/?id=3484671309) works
+- ✅ [(sbz) WVC - Work Modes Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579) works
+- ⬜ [(sbz) BioReactor Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368): not confirmed yet
+- ⬜ [(sbz) Human Power Generator Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 1](https://steamcommunity.com/sharedfiles/filedetails/?id=2116537544): not confirmed yet
+- ⬜ [(sbz) Mechanoid Bench 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2521636816): not confirmed yet
+- ⬜ [(sbz) QEE Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2537170469): not confirmed yet
+- ⬜ [(sbz) RazzleDazzle Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=2903579189): not confirmed yet
+
+</details>
+
 <details><summary>Sarg Bjornson: 28 mods that work</summary>
 
 - ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
@@ -266,6 +309,48 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) works
 - ✅ [The Joris Experience](https://steamcommunity.com/sharedfiles/filedetails/?id=2469797693) works
 - ✅ [What's for sale?](https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064) works
+
+</details>
+
+<details><summary>VOID: 1 mods that work</summary>
+
+- ✅ [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848) works
+- ⬜ [Deep Stack](https://steamcommunity.com/sharedfiles/filedetails/?id=1874659640): not confirmed yet
+- ⬜ [FlashSpeed](https://steamcommunity.com/sharedfiles/filedetails/?id=1874682760): not confirmed yet
+- ⬜ [Gradient Pack I](https://steamcommunity.com/sharedfiles/filedetails/?id=2541471032): not confirmed yet
+- ⬜ [SpawnStory](https://steamcommunity.com/sharedfiles/filedetails/?id=1874679953): not confirmed yet
+- ⬜ [SZ_Atmospheric Events](https://steamcommunity.com/sharedfiles/filedetails/?id=1874676885): not confirmed yet
+- ⬜ [SZ_Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=1874668171): not confirmed yet
+- ⬜ [SZ_StonesAndTerrains](https://steamcommunity.com/sharedfiles/filedetails/?id=1874663469): not confirmed yet
+- ⬜ [SZ_Terrains](https://steamcommunity.com/sharedfiles/filedetails/?id=1874666038): not confirmed yet
+- ⬜ [Terraform Rimworld](https://steamcommunity.com/sharedfiles/filedetails/?id=1874652867): not confirmed yet
+
+</details>
+
+<details><summary>Jaxe: 1 mods that work</summary>
+
+- ✅ [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) works
+- ⬜ [BoomMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1504182014): not confirmed yet
+- ⬜ [Collapser](https://steamcommunity.com/sharedfiles/filedetails/?id=1499847220): not confirmed yet
+- ⬜ [Filter Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=2812197851): not confirmed yet
+- ⬜ [Hive Protection](https://steamcommunity.com/sharedfiles/filedetails/?id=3536627722): not confirmed yet
+- ⬜ [Interaction Bubbles](https://steamcommunity.com/sharedfiles/filedetails/?id=1516158345): not confirmed yet
+- ⬜ [More Random Seeds](https://steamcommunity.com/sharedfiles/filedetails/?id=1501463043): not confirmed yet
+- ⬜ [Smart Minify](https://steamcommunity.com/sharedfiles/filedetails/?id=2815301242): not confirmed yet
+- ⬜ [Toggle Harvest](https://steamcommunity.com/sharedfiles/filedetails/?id=1499848654): not confirmed yet
+
+</details>
+
+<details><summary>Andromeda: 2 mods that work</summary>
+
+- ✅ [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) works
+- ✅ [Nice Inventory Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594) works
+- ⬜ [Help me build](https://steamcommunity.com/sharedfiles/filedetails/?id=3534699220): not confirmed yet
+- ⬜ [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671): not confirmed yet
+- ⬜ [Nice Hands Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3302328100): not confirmed yet
+- ⬜ [Nice Plants Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3685058533): not confirmed yet
+- ⬜ [Stack gap](https://steamcommunity.com/sharedfiles/filedetails/?id=3071298014): not confirmed yet
+- ⬜ [Useful Marks](https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327): not confirmed yet
 
 </details>
 
