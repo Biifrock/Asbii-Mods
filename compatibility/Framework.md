@@ -62,7 +62,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **All 1 mods by CaesarV5 work with this mod.**
 - ✅ **All 1 mods by Ogre work with this mod.**
 - ✅ **All 1 mods by CeilingYoda work with this mod.**
-- ✅ **30 mods by other creators work with this mod.**
+- ✅ **31 mods by other creators work with this mod.**
 
 ### Every mod, one by one
 
@@ -1577,7 +1577,7 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
-<details><summary>Other creators: 30 mods that work</summary>
+<details><summary>Other creators: 31 mods that work</summary>
 
 - ✅ [(1.7) Colonist Portrait UI](https://steamcommunity.com/sharedfiles/filedetails/?id=3830092792) works
 - ✅ [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212) works
@@ -1595,6 +1595,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ [Mine Sight](https://steamcommunity.com/sharedfiles/filedetails/?id=3769804600) works
 - ✅ [Mines 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2503894706) works
 - ✅ [Modern Notifications](https://steamcommunity.com/sharedfiles/filedetails/?id=3752932665) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
 - ✅ [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192) works
 - ✅ [Nice Bill Tab - Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311) works
 - ✅ [Numbers (1.7 Temp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854558535) works
@@ -1670,7 +1671,7 @@ These 32 mods change some of the same parts of the game as this one. That is com
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 157 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 156 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -1768,7 +1769,6 @@ These 32 mods change some of the same parts of the game as this one. That is com
 - [Misstall's Vigil Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3473101740)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [My Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=3849020284)
 - [NANAME Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=3293767181)
 - [NewRatkinPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)

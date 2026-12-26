@@ -45,6 +45,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
 - ✅ **1 of the 2 mods by Hultis work with this mod.** The others have not been confirmed yet.
+- ✅ **2 mods by other creators work with this mod.**
 
 ### Every mod, one by one
 
@@ -375,6 +376,13 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Other creators: 2 mods that work</summary>
+
+- ✅ [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422) works
+- ✅ [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525) works
+
+</details>
+
 ## Mod families
 
 | Family | Status | Reviewed |
@@ -401,7 +409,7 @@ These 4 mods change some of the same parts of the game as this one. That is comm
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 228 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 226 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -430,7 +438,6 @@ These 4 mods change some of the same parts of the game as this one. That is comm
 - [(Aya)Xenoorca Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2216916011)
 - [(B98) Universal RimTranslator – Auto-Translate All Your Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=3828696212)
 - [Beautiful Bodies](https://steamcommunity.com/sharedfiles/filedetails/?id=2068281501)
-- [Better Architect Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3563882422)
 - [Better ModMismatch Window](https://steamcommunity.com/sharedfiles/filedetails/?id=1872244972)
 - [Better Pawn Control Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=3724294345)
 - [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321)
@@ -538,7 +545,6 @@ These 4 mods change some of the same parts of the game as this one. That is comm
 - [Monolyn Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3742031864)
 - [Moosesian race](https://steamcommunity.com/sharedfiles/filedetails/?id=2549028560)
 - [Move the Patient](https://steamcommunity.com/sharedfiles/filedetails/?id=3574898541)
-- [Move Your Monolith](https://steamcommunity.com/sharedfiles/filedetails/?id=3221480525)
 - [Mugirl Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3578882219)
 - [Multi-Doctor Surgery](https://steamcommunity.com/sharedfiles/filedetails/?id=3356249192)
 - [Muzzle Flash](https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219)
