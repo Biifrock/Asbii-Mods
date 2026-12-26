@@ -41,8 +41,10 @@ Needs **Royalty**. Every other DLC is optional.
 All of these mods were started and tested in the game together with this one.
 
 - ✅ **35 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
+- ✅ **35 of the 52 mods by Neronix17 work with this mod.** The others have not been confirmed yet.
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
+- ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
 
 ### Psycast mods by these creators
@@ -179,6 +181,63 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Neronix17: 35 mods that work</summary>
+
+- ✅ [Archotech Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=2995858859) works
+- ✅ [Asimov](https://steamcommunity.com/sharedfiles/filedetails/?id=3096481956) works
+- ✅ [Celestials](https://steamcommunity.com/sharedfiles/filedetails/?id=2483263407) works
+- ✅ [Character Editor Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2855844396) works
+- ✅ [Geothermal Coolers](https://steamcommunity.com/sharedfiles/filedetails/?id=2554535077) works
+- ✅ [Hair Extensions](https://steamcommunity.com/sharedfiles/filedetails/?id=2295386535) works
+- ✅ [Mechadroids](https://steamcommunity.com/sharedfiles/filedetails/?id=2209025387) works
+- ✅ [Outer Rim - Chiss Ascendancy](https://steamcommunity.com/sharedfiles/filedetails/?id=2919962538) works
+- ✅ [Outer Rim - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2919227155) works
+- ✅ [Outer Rim - Droid Depot](https://steamcommunity.com/sharedfiles/filedetails/?id=3096501398) works
+- ✅ [Outer Rim - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2919553599) works
+- ✅ [Outer Rim - Galactic Diversity](https://steamcommunity.com/sharedfiles/filedetails/?id=2980427615) works
+- ✅ [Outer Rim - Galactic Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2919248699) works
+- ✅ [Outer Rim - Galactic Republic](https://steamcommunity.com/sharedfiles/filedetails/?id=2971930101) works
+- ✅ [Outer Rim - Mandalore](https://steamcommunity.com/sharedfiles/filedetails/?id=2920516629) works
+- ✅ [Outer Rim - Old Republic](https://steamcommunity.com/sharedfiles/filedetails/?id=2926855407) works
+- ✅ [Outer Rim - Rebel Alliance](https://steamcommunity.com/sharedfiles/filedetails/?id=2919249903) works
+- ✅ [Outer Rim - Soundtrack](https://steamcommunity.com/sharedfiles/filedetails/?id=2435119218) works
+- ✅ [Outland - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2755501685) works
+- ✅ [Outland - Eastborn Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=2755502128) works
+- ✅ [Outland - Furniture & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2897435739) works
+- ✅ [Outland - Genetics](https://steamcommunity.com/sharedfiles/filedetails/?id=2910172297) works
+- ✅ [Outland - More Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=2873199953) works
+- ✅ [Outland - Terrain](https://steamcommunity.com/sharedfiles/filedetails/?id=2850840457) works
+- ✅ [ReSplice: Charmweavers](https://steamcommunity.com/sharedfiles/filedetails/?id=3131996691) works
+- ✅ [Rimsenal Hair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2747368450) works
+- ✅ [Seamless Embrasures](https://steamcommunity.com/sharedfiles/filedetails/?id=2290689449) works
+- ✅ [Shield Generators](https://steamcommunity.com/sharedfiles/filedetails/?id=2540563802) works
+- ✅ [Tabula Rasa](https://steamcommunity.com/sharedfiles/filedetails/?id=1660622094) works
+- ✅ [Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414) works
+- ✅ [Vanilla Beards Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2777098392) works
+- ✅ [Vanilla Hair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2748834409) works
+- ✅ [Vanilla Pawns Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=2275310562) works
+- ✅ [Won Hair Men Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223302) works
+- ✅ [Won Hair Women Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223639) works
+- ⬜ [Air Generator](https://steamcommunity.com/sharedfiles/filedetails/?id=2999510318): not confirmed yet
+- ⬜ [Faunapedia](https://steamcommunity.com/sharedfiles/filedetails/?id=3434704477): not confirmed yet
+- ⬜ [Micro Comms Console](https://steamcommunity.com/sharedfiles/filedetails/?id=2951438731): not confirmed yet
+- ⬜ [Outer Rim - Separatists](https://steamcommunity.com/sharedfiles/filedetails/?id=3097604003): not confirmed yet
+- ⬜ [Outland - Motz Coalition](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780788): not confirmed yet
+- ⬜ [Outland - Redburn Pact](https://steamcommunity.com/sharedfiles/filedetails/?id=2839780900): not confirmed yet
+- ⬜ [Outland - Toxic Forest](https://steamcommunity.com/sharedfiles/filedetails/?id=2985460903): not confirmed yet
+- ⬜ [Outland - Vathun Nobles](https://steamcommunity.com/sharedfiles/filedetails/?id=3024247203): not confirmed yet
+- ⬜ [Pawn Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=3095722491): not confirmed yet
+- ⬜ [Psysight](https://steamcommunity.com/sharedfiles/filedetails/?id=2842840009): not confirmed yet
+- ⬜ [Rim-Effect Renegade: Asari and Reapers](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370728): not confirmed yet
+- ⬜ [Rim-Effect Renegade: Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3473370247): not confirmed yet
+- ⬜ [Rim-Effect Renegade: Drell](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371103): not confirmed yet
+- ⬜ [Rim-Effect Renegade: Extended Cut](https://steamcommunity.com/sharedfiles/filedetails/?id=3473382290): not confirmed yet
+- ⬜ [Rim-Effect Renegade: N7](https://steamcommunity.com/sharedfiles/filedetails/?id=3473371554): not confirmed yet
+- ⬜ [Subpersona Shells](https://steamcommunity.com/sharedfiles/filedetails/?id=2771583816): not confirmed yet
+- ⬜ [Xeva's Rimhair Retextured](https://steamcommunity.com/sharedfiles/filedetails/?id=3132223992): not confirmed yet
+
+</details>
+
 <details><summary>seobongzu: 30 mods that work</summary>
 
 - ✅ [(sbz) Archotech Brain](https://steamcommunity.com/sharedfiles/filedetails/?id=2117372066) works
@@ -252,6 +311,39 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Sarg Bjornson: 28 mods that work</summary>
+
+- ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
+- ✅ [Alpha Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464) works
+- ✅ [Alpha Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673) works
+- ✅ [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) works
+- ✅ [Alpha Books](https://steamcommunity.com/sharedfiles/filedetails/?id=3403180654) works
+- ✅ [Alpha Crafts](https://steamcommunity.com/sharedfiles/filedetails/?id=3382446150) works
+- ✅ [Alpha Genes](https://steamcommunity.com/sharedfiles/filedetails/?id=2891845502) works
+- ✅ [Alpha Implants](https://steamcommunity.com/sharedfiles/filedetails/?id=3275091331) works
+- ✅ [Alpha Mechs](https://steamcommunity.com/sharedfiles/filedetails/?id=2973169158) works
+- ✅ [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) works
+- ✅ [Alpha Prefabs](https://steamcommunity.com/sharedfiles/filedetails/?id=3070780021) works
+- ✅ [Alpha Props - Parks and Gardens](https://steamcommunity.com/sharedfiles/filedetails/?id=3146268928) works
+- ✅ [Alpha Props - Ship Parts](https://steamcommunity.com/sharedfiles/filedetails/?id=3221222211) works
+- ✅ [Alpha Random](https://steamcommunity.com/sharedfiles/filedetails/?id=3642631969) works
+- ✅ [Alpha Skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3448953006) works
+- ✅ [Alpha Vehicles - Age of Sail](https://steamcommunity.com/sharedfiles/filedetails/?id=3177395100) works
+- ✅ [Alpha Vehicles - Early Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=3337198188) works
+- ✅ [Alpha Vehicles - Early Flight](https://steamcommunity.com/sharedfiles/filedetails/?id=3746459582) works
+- ✅ [Alpha Vehicles - Neolithic](https://steamcommunity.com/sharedfiles/filedetails/?id=3028675048) works
+- ✅ [Better ground-penetrating scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3203274131) works
+- ✅ [Colored deep resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3203269467) works
+- ✅ [Erin's Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2463358089) works
+- ✅ [Jewelry](https://steamcommunity.com/sharedfiles/filedetails/?id=3203280763) works
+- ✅ [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938) works
+- ✅ [Smart Odyssey](https://steamcommunity.com/sharedfiles/filedetails/?id=3522762411) works
+- ✅ [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) works
+- ✅ [The Joris Experience](https://steamcommunity.com/sharedfiles/filedetails/?id=2469797693) works
+- ✅ [What's for sale?](https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064) works
+
+</details>
+
 <details><summary>breadmo: 27 mods that work</summary>
 
 - ✅ [(SSR)Beautiful Body 身形美化](https://steamcommunity.com/sharedfiles/filedetails/?id=2985408740) works
@@ -299,7 +391,7 @@ All of these mods were started and tested in the game together with this one.
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 235 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 233 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -500,7 +592,6 @@ All of these mods were started and tested in the game together with this one.
 - [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
 - [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
 - [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
 - [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
@@ -511,7 +602,6 @@ All of these mods were started and tested in the game together with this one.
 - [Sylvie Race](https://steamcommunity.com/sharedfiles/filedetails/?id=3689224250)
 - [(SYR) Processor Framework - Legacy Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3818640415)
 - [SZ_Floors](https://steamcommunity.com/sharedfiles/filedetails/?id=1874668171)
-- [Tabula Rasa](https://steamcommunity.com/sharedfiles/filedetails/?id=1660622094)
 - [Tavern](https://steamcommunity.com/sharedfiles/filedetails/?id=3775694305)
 - [The Profaned](https://steamcommunity.com/sharedfiles/filedetails/?id=3202008037)
 - [Tilled Soil](https://steamcommunity.com/sharedfiles/filedetails/?id=725747149)

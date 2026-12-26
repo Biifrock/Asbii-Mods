@@ -35,6 +35,7 @@ All of these mods were started and tested in the game together with this one.
 - ✅ **35 of the 120 mods by Oskar Potocki work with this mod.** The others have not been confirmed yet.
 - ✅ **30 of the 34 mods by seobongzu work with this mod.** The others have not been confirmed yet.
 - ✅ **All 29 mods by Meme Goddess work with this mod.**
+- ✅ **All 28 mods by Sarg Bjornson work with this mod.**
 - ✅ **All 27 mods by breadmo work with this mod.**
 
 ### Weapon mods by these creators
@@ -43,6 +44,7 @@ All of these mods were started and tested in the game together with this one.
 |---|---|---|
 | [Vanilla Weapons Expanded - Bioferrite](https://steamcommunity.com/sharedfiles/filedetails/?id=3287469135) | Oskar Potocki | ✅ Works |
 | [RunAndGun - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3562365100) | Meme Goddess | ✅ Works |
+| [Alpha Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464) | Sarg Bjornson | ✅ Works |
 | [CeleTech Arsenal MKIII](https://steamcommunity.com/sharedfiles/filedetails/?id=3446237098) | breadmo | ✅ Works |
 | [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | breadmo | ✅ Works |
 | [Giant autocannon turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3145966114) | breadmo | ✅ Works |
@@ -248,6 +250,39 @@ All of these mods were started and tested in the game together with this one.
 
 </details>
 
+<details><summary>Sarg Bjornson: 28 mods that work</summary>
+
+- ✅ [Alpha Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856) works
+- ✅ [Alpha Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464) works
+- ✅ [Alpha Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=1558161673) works
+- ✅ [Alpha Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677) works
+- ✅ [Alpha Books](https://steamcommunity.com/sharedfiles/filedetails/?id=3403180654) works
+- ✅ [Alpha Crafts](https://steamcommunity.com/sharedfiles/filedetails/?id=3382446150) works
+- ✅ [Alpha Genes](https://steamcommunity.com/sharedfiles/filedetails/?id=2891845502) works
+- ✅ [Alpha Implants](https://steamcommunity.com/sharedfiles/filedetails/?id=3275091331) works
+- ✅ [Alpha Mechs](https://steamcommunity.com/sharedfiles/filedetails/?id=2973169158) works
+- ✅ [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) works
+- ✅ [Alpha Prefabs](https://steamcommunity.com/sharedfiles/filedetails/?id=3070780021) works
+- ✅ [Alpha Props - Parks and Gardens](https://steamcommunity.com/sharedfiles/filedetails/?id=3146268928) works
+- ✅ [Alpha Props - Ship Parts](https://steamcommunity.com/sharedfiles/filedetails/?id=3221222211) works
+- ✅ [Alpha Random](https://steamcommunity.com/sharedfiles/filedetails/?id=3642631969) works
+- ✅ [Alpha Skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3448953006) works
+- ✅ [Alpha Vehicles - Age of Sail](https://steamcommunity.com/sharedfiles/filedetails/?id=3177395100) works
+- ✅ [Alpha Vehicles - Early Cars](https://steamcommunity.com/sharedfiles/filedetails/?id=3337198188) works
+- ✅ [Alpha Vehicles - Early Flight](https://steamcommunity.com/sharedfiles/filedetails/?id=3746459582) works
+- ✅ [Alpha Vehicles - Neolithic](https://steamcommunity.com/sharedfiles/filedetails/?id=3028675048) works
+- ✅ [Better ground-penetrating scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3203274131) works
+- ✅ [Colored deep resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3203269467) works
+- ✅ [Erin's Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2463358089) works
+- ✅ [Jewelry](https://steamcommunity.com/sharedfiles/filedetails/?id=3203280763) works
+- ✅ [Megafauna](https://steamcommunity.com/sharedfiles/filedetails/?id=1055485938) works
+- ✅ [Smart Odyssey](https://steamcommunity.com/sharedfiles/filedetails/?id=3522762411) works
+- ✅ [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424) works
+- ✅ [The Joris Experience](https://steamcommunity.com/sharedfiles/filedetails/?id=2469797693) works
+- ✅ [What's for sale?](https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064) works
+
+</details>
+
 <details><summary>breadmo: 27 mods that work</summary>
 
 - ✅ [(SSR)Beautiful Body 身形美化](https://steamcommunity.com/sharedfiles/filedetails/?id=2985408740) works
@@ -295,7 +330,7 @@ All of these mods were started and tested in the game together with this one.
 
 ## Other reviewed mods
 
-🟢 Expected to work with all 236 of these. Their files were compared and nothing conflicts.
+🟢 Expected to work with all 235 of these. Their files were compared and nothing conflicts.
 
 <details><summary>Show the list</summary>
 
@@ -497,7 +532,6 @@ All of these mods were started and tested in the game together with this one.
 - [Simple sidearms（1.7 Continue）](https://steamcommunity.com/sharedfiles/filedetails/?id=3852840657)
 - [Simple Warrants](https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755)
 - [Smarter Construction](https://steamcommunity.com/sharedfiles/filedetails/?id=2202185773)
-- [Smart Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424)
 - [Social Experience from Trade](https://steamcommunity.com/sharedfiles/filedetails/?id=3400608063)
 - [Soul Weaver](https://steamcommunity.com/sharedfiles/filedetails/?id=3568502092)
 - [Spellbook](https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758)
