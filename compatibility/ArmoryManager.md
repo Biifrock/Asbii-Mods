@@ -2,7 +2,7 @@
 
 # Asbii Armory Manager: Compatibility
 
-RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3863030528)
+RimWorld 1.7 · Mod version 1.0.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3863030528)
 
 | Status | Meaning |
 |---|---|

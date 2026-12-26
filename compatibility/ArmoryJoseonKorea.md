@@ -2,7 +2,7 @@
 
 # Asbii Armory - Joseon Korea: Compatibility
 
-RimWorld 1.7 · Mod version 0.1.2 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862772784)
+RimWorld 1.7 · Mod version 0.1.2 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862772784)
 
 | Status | Meaning |
 |---|---|

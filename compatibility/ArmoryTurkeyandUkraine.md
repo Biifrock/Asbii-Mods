@@ -2,7 +2,7 @@
 
 # Asbii Armory - Turkey and Ukraine: Compatibility
 
-RimWorld 1.7 · Mod version 0.1.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862775164)
+RimWorld 1.7 · Mod version 0.1.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862775164)
 
 | Status | Meaning |
 |---|---|

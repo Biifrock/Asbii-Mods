@@ -2,7 +2,7 @@
 
 # Asbii Armory - United Kingdom: Compatibility
 
-RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862690606)
+RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862690606)
 
 | Status | Meaning |
 |---|---|

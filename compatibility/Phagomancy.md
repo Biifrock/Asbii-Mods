@@ -2,7 +2,7 @@
 
 # Asbii Phagomancy: Compatibility
 
-RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862782133)
+RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862782133)
 
 | Status | Meaning |
 |---|---|

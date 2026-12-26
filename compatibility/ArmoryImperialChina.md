@@ -2,7 +2,7 @@
 
 # Asbii Armory - Imperial China: Compatibility
 
-RimWorld 1.7 · Mod version 0.2.1 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862685689)
+RimWorld 1.7 · Mod version 0.2.1 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862685689)
 
 | Status | Meaning |
 |---|---|

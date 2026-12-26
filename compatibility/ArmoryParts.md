@@ -2,7 +2,7 @@
 
 # Asbii Armory - Parts: Compatibility
 
-RimWorld 1.7 · Mod version 0.1.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862728271)
+RimWorld 1.7 · Mod version 0.1.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862728271)
 
 | Status | Meaning |
 |---|---|
@@ -30,15 +30,47 @@ Works with or without the DLCs.
 
 ## Tested by creator
 
-These mods were started and tested in the game together with this one.
+All of these mods were started and tested in the game together with this one.
 
-| Creator | Tested |
-|---|---|
-| **breadmo** | ✅ Tested: 1 of 27 mods |
+- ✅ **1 of the 27 mods by breadmo work with this mod.** The others have not been confirmed yet.
 
-<details><summary>breadmo: show the list</summary>
+### Weapon mods by these creators
 
-- [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103)
+| Mod | Creator | Status |
+|---|---|---|
+| [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | breadmo | ✅ Works |
+
+### Every mod, one by one
+
+<details><summary>breadmo: 1 mods that work</summary>
+
+- ✅ [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) works
+- ⬜ [(SSR)Beautiful Body 身形美化](https://steamcommunity.com/sharedfiles/filedetails/?id=2985408740): not confirmed yet
+- ⬜ [(SSR)Solar System Republic Vehicles Part 太阳系共和国载具拓展包](https://steamcommunity.com/sharedfiles/filedetails/?id=3021159583): not confirmed yet
+- ⬜ [Ancient amorphous threat](https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985): not confirmed yet
+- ⬜ [Ancient hydroponic farm facilities](https://steamcommunity.com/sharedfiles/filedetails/?id=3075384838): not confirmed yet
+- ⬜ [Ancient mining industry](https://steamcommunity.com/sharedfiles/filedetails/?id=3141472661): not confirmed yet
+- ⬜ [Ancient urban ruins](https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206): not confirmed yet
+- ⬜ [Ascension Megacorp](https://steamcommunity.com/sharedfiles/filedetails/?id=3678583415): not confirmed yet
+- ⬜ [CeleTech Arsenal MKIII](https://steamcommunity.com/sharedfiles/filedetails/?id=3446237098): not confirmed yet
+- ⬜ [Cinders of the Embergarden](https://steamcommunity.com/sharedfiles/filedetails/?id=3421959154): not confirmed yet
+- ⬜ [Decorations and dishes at Gorgeous banquet](https://steamcommunity.com/sharedfiles/filedetails/?id=3027639868): not confirmed yet
+- ⬜ [ExGT Bio Mechanoid](https://steamcommunity.com/sharedfiles/filedetails/?id=3177873316): not confirmed yet
+- ⬜ [Giant autocannon turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3145966114): not confirmed yet
+- ⬜ [Giant uranium slug turret](https://steamcommunity.com/sharedfiles/filedetails/?id=3133170765): not confirmed yet
+- ⬜ [Glitterworld Destroyer 5 - Mechanoid Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3550544871): not confirmed yet
+- ⬜ [Glitterworld Destroyer 5 Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3550578949): not confirmed yet
+- ⬜ [Metalhorror Scanner](https://steamcommunity.com/sharedfiles/filedetails/?id=3223107890): not confirmed yet
+- ⬜ [The Dead Man's Switch - AncientCorps](https://steamcommunity.com/sharedfiles/filedetails/?id=3469398006): not confirmed yet
+- ⬜ [The Dead Man's Switch - Expedition](https://steamcommunity.com/sharedfiles/filedetails/?id=3689879335): not confirmed yet
+- ⬜ [The Dead Man's Switch - MobileDragoon](https://steamcommunity.com/sharedfiles/filedetails/?id=3377130226): not confirmed yet
+- ⬜ [The Dead Man's Switch - Synthetic](https://steamcommunity.com/sharedfiles/filedetails/?id=3374615241): not confirmed yet
+- ⬜ [The Dead Man's Switch - Synthriada](https://steamcommunity.com/sharedfiles/filedetails/?id=3835512735): not confirmed yet
+- ⬜ [The Dead Man's Switch II](https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478): not confirmed yet
+- ⬜ [Victorian decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828): not confirmed yet
+- ⬜ [VNPE RP Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3534603208): not confirmed yet
+- ⬜ [Void Extractor虚空提取器](https://steamcommunity.com/sharedfiles/filedetails/?id=3555744865): not confirmed yet
+- ⬜ [灵能扩展:机械师战术协议 (Mechanitor Tactical Protocol)](https://steamcommunity.com/sharedfiles/filedetails/?id=3786067817): not confirmed yet
 
 </details>
 

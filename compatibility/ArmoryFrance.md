@@ -2,7 +2,7 @@
 
 # Asbii Armory - France: Compatibility
 
-RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862680267)
+RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862680267)
 
 | Status | Meaning |
 |---|---|

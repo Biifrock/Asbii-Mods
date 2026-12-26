@@ -2,7 +2,7 @@
 
 # Asbii Armory - Israel: Compatibility
 
-RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862730562)
+RimWorld 1.7 · Mod version 0.2.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862730562)
 
 | Status | Meaning |
 |---|---|

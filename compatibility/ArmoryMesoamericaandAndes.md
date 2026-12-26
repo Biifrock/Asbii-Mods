@@ -2,7 +2,7 @@
 
 # Asbii Armory - Mesoamerica and Andes: Compatibility
 
-RimWorld 1.7 · Mod version 0.1.2 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862730159)
+RimWorld 1.7 · Mod version 0.1.2 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862730159)
 
 | Status | Meaning |
 |---|---|

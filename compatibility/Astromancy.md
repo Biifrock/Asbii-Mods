@@ -2,7 +2,7 @@
 
 # Asbii Astromancy: Compatibility
 
-RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 25 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780580)
+RimWorld 1.7 · Mod version 1.1.0 · Last reviewed 26 December 2026 · [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780580)
 
 | Status | Meaning |
 |---|---|
